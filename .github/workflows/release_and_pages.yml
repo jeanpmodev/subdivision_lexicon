@@ -37,7 +37,7 @@ jobs:
         with:
           ruby-version: "3.3"
       - run: ruby bin/subdivision_lexicon build dist
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
       - uses: actions/deploy-pages@v4

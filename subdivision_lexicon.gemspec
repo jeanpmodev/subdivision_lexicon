@@ -13,10 +13,12 @@ Gem::Specification.new do |spec|
     "source_code_uri" => spec.homepage,
     "documentation_uri" => "https://jeanpmodev.github.io/subdivision_lexicon",
     "bug_tracker_uri" => "#{spec.homepage}/issues",
+    "changelog_uri" => "#{spec.homepage}/blob/main/CHANGELOG.md",
+    "funding_uri" => "https://github.com/sponsors/jeanpmodev",
     "rubygems_mfa_required" => "true"
   }
 
-  spec.files         = Dir["lib/**/*", "sig/**/*", "data/**/*", "bin/*", "LICENSE", "README.md"]
+  spec.files         = Dir["lib/**/*", "sig/**/*", "data/**/*", "bin/*", "LICENSE", "README.md", "CHANGELOG.md"]
   spec.bindir        = "bin"
   spec.executables   = ["subdivision_lexicon", "sublex"]
   spec.require_paths = ["lib"]

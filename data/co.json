@@ -1,0 +1,104 @@
+{
+  "country": "CO",
+  "language": "es",
+  "entries": [
+    {
+      "word": "ARANAR",
+      "meaning": "Palabra verificada en el diccionario espanol (arañar) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "ARA",
+          "name": "Arauca"
+        },
+        {
+          "code": "NAR",
+          "name": "Nariño"
+        }
+      ]
+    },
+    {
+      "word": "CASARA",
+      "meaning": "Palabra verificada en el diccionario espanol (casara) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "CAS",
+          "name": "Casanare"
+        },
+        {
+          "code": "ARA",
+          "name": "Arauca"
+        }
+      ]
+    },
+    {
+      "word": "CAUCHO",
+      "meaning": "Palabra verificada en el diccionario espanol (caucho) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "CAU",
+          "name": "Cauca"
+        },
+        {
+          "code": "CHO",
+          "name": "Chocó"
+        }
+      ]
+    },
+    {
+      "word": "CAUSAN",
+      "meaning": "Palabra verificada en el diccionario espanol (causan) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "CAU",
+          "name": "Cauca"
+        },
+        {
+          "code": "SAN",
+          "name": "Santander"
+        }
+      ]
+    },
+    {
+      "word": "CORCHO",
+      "meaning": "Palabra verificada en el diccionario espanol (corcho) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "COR",
+          "name": "Córdoba"
+        },
+        {
+          "code": "CHO",
+          "name": "Chocó"
+        }
+      ]
+    },
+    {
+      "word": "SANARA",
+      "meaning": "Palabra verificada en el diccionario espanol (sanará) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "SAN",
+          "name": "Santander"
+        },
+        {
+          "code": "ARA",
+          "name": "Arauca"
+        }
+      ]
+    },
+    {
+      "word": "SANCHO",
+      "meaning": "Palabra verificada en el diccionario espanol (sancho) formada por codigos departamentales.",
+      "segments": [
+        {
+          "code": "SAN",
+          "name": "Santander"
+        },
+        {
+          "code": "CHO",
+          "name": "Chocó"
+        }
+      ]
+    }
+  ]
+}

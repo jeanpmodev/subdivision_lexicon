@@ -1,0 +1,34 @@
+{
+  "country": "AU",
+  "language": "en",
+  "entries": [
+    {
+      "word": "SANT",
+      "meaning": "Verified English dictionary word (sant) formed from Australian state/territory codes.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "South Australia"
+        },
+        {
+          "code": "NT",
+          "name": "Northern Territory"
+        }
+      ]
+    },
+    {
+      "word": "WANT",
+      "meaning": "To wish for or desire (something); to feel a need or desire for; to crave, hanker, or demand. .mw-parser-output .defdate{font-size:smaller}",
+      "segments": [
+        {
+          "code": "WA",
+          "name": "Western Australia"
+        },
+        {
+          "code": "NT",
+          "name": "Northern Territory"
+        }
+      ]
+    }
+  ]
+}

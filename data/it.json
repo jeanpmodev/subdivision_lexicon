@@ -4,7 +4,7 @@
   "entries": [
     {
       "word": "CHAN",
-      "meaning": "Verified IT dictionary word (chan) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (chan) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "CH",
@@ -18,7 +18,7 @@
     },
     {
       "word": "CHAT",
-      "meaning": "Verified IT dictionary word (chat) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (chat) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "CH",
@@ -32,7 +32,7 @@
     },
     {
       "word": "CHEN",
-      "meaning": "Verified IT dictionary word (chen) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (chen) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "CH",
@@ -46,7 +46,7 @@
     },
     {
       "word": "CHAR",
-      "meaning": "Verified IT dictionary word (char) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (char) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "CH",
@@ -60,7 +60,7 @@
     },
     {
       "word": "CHAO",
-      "meaning": "Verified IT dictionary word (chao) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (chao) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "CH",
@@ -74,7 +74,7 @@
     },
     {
       "word": "PETE",
-      "meaning": "Verified IT dictionary word (pete) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pete) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -88,7 +88,7 @@
     },
     {
       "word": "PECE",
-      "meaning": "Verified IT dictionary word (pece) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pece) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -102,7 +102,7 @@
     },
     {
       "word": "PENA",
-      "meaning": "Verified IT dictionary word (pena) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pena) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -116,7 +116,7 @@
     },
     {
       "word": "PESA",
-      "meaning": "Verified IT dictionary word (pesa) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pesa) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -130,7 +130,7 @@
     },
     {
       "word": "PERA",
-      "meaning": "Verified IT dictionary word (pera) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pera) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -144,7 +144,7 @@
     },
     {
       "word": "PERE",
-      "meaning": "Verified IT dictionary word (pere) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pere) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -158,7 +158,7 @@
     },
     {
       "word": "PELT",
-      "meaning": "Verified IT dictionary word (pelt) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pelt) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -172,7 +172,7 @@
     },
     {
       "word": "PERI",
-      "meaning": "Verified IT dictionary word (peri) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (peri) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -186,7 +186,7 @@
     },
     {
       "word": "PELO",
-      "meaning": "Verified IT dictionary word (pelo) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (pelo) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -200,7 +200,7 @@
     },
     {
       "word": "PESO",
-      "meaning": "Verified IT dictionary word (peso) formed from IT subdivision codes.",
+      "meaning": "Parola verificata nel dizionario italiano (peso) formata dalle sigle delle province.",
       "segments": [
         {
           "code": "PE",
@@ -209,6 +209,356 @@
         {
           "code": "SO",
           "name": "Sondrio"
+        }
+      ]
+    },
+    {
+      "word": "PETO",
+      "meaning": "Parola verificata nel dizionario italiano (peto) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "TO",
+          "name": "Torino"
+        }
+      ]
+    },
+    {
+      "word": "PETA",
+      "meaning": "Parola verificata nel dizionario italiano (peta) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "TA",
+          "name": "Taranto"
+        }
+      ]
+    },
+    {
+      "word": "PELI",
+      "meaning": "Parola verificata nel dizionario italiano (peli) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "LI",
+          "name": "Livorno"
+        }
+      ]
+    },
+    {
+      "word": "PESI",
+      "meaning": "Parola verificata nel dizionario italiano (pesi) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "SI",
+          "name": "Siena"
+        }
+      ]
+    },
+    {
+      "word": "PERO",
+      "meaning": "Parola verificata nel dizionario italiano (però) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "RO",
+          "name": "Rovigo"
+        }
+      ]
+    },
+    {
+      "word": "TECH",
+      "meaning": "Parola verificata nel dizionario italiano (tech) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "CH",
+          "name": "Chieti"
+        }
+      ]
+    },
+    {
+      "word": "TESA",
+      "meaning": "Parola verificata nel dizionario italiano (tesa) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "SA",
+          "name": "Salerno"
+        }
+      ]
+    },
+    {
+      "word": "TEMO",
+      "meaning": "Parola verificata nel dizionario italiano (temo) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "MO",
+          "name": "Modena"
+        }
+      ]
+    },
+    {
+      "word": "TERI",
+      "meaning": "Parola verificata nel dizionario italiano (teri) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "RI",
+          "name": "Rieti"
+        }
+      ]
+    },
+    {
+      "word": "TELO",
+      "meaning": "Parola verificata nel dizionario italiano (telo) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "LO",
+          "name": "Lodi"
+        }
+      ]
+    },
+    {
+      "word": "TEMI",
+      "meaning": "Parola verificata nel dizionario italiano (temi) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "MI",
+          "name": "Milano"
+        }
+      ]
+    },
+    {
+      "word": "TESO",
+      "meaning": "Parola verificata nel dizionario italiano (teso) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "SO",
+          "name": "Sondrio"
+        }
+      ]
+    },
+    {
+      "word": "TELE",
+      "meaning": "Parola verificata nel dizionario italiano (tele) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "LE",
+          "name": "Lecce"
+        }
+      ]
+    },
+    {
+      "word": "TECA",
+      "meaning": "Parola verificata nel dizionario italiano (teca) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "CA",
+          "name": "Cagliari"
+        }
+      ]
+    },
+    {
+      "word": "TESS",
+      "meaning": "Parola verificata nel dizionario italiano (tess) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "SS",
+          "name": "Sassari"
+        }
+      ]
+    },
+    {
+      "word": "TEEN",
+      "meaning": "Parola verificata nel dizionario italiano (teen) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "EN",
+          "name": "Enna"
+        }
+      ]
+    },
+    {
+      "word": "TEME",
+      "meaning": "Parola verificata nel dizionario italiano (teme) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "ME",
+          "name": "Mesaina"
+        }
+      ]
+    },
+    {
+      "word": "TELI",
+      "meaning": "Parola verificata nel dizionario italiano (teli) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "LI",
+          "name": "Livorno"
+        }
+      ]
+    },
+    {
+      "word": "TESI",
+      "meaning": "Parola verificata nel dizionario italiano (tesi) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "TE",
+          "name": "Teramo"
+        },
+        {
+          "code": "SI",
+          "name": "Siena"
+        }
+      ]
+    },
+    {
+      "word": "KRAV",
+      "meaning": "Parola verificata nel dizionario italiano (krav) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "KR",
+          "name": "Crotone"
+        },
+        {
+          "code": "AV",
+          "name": "Avellino"
+        }
+      ]
+    },
+    {
+      "word": "KRIS",
+      "meaning": "Parola verificata nel dizionario italiano (kris) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "KR",
+          "name": "Crotone"
+        },
+        {
+          "code": "IS",
+          "name": "Isernia"
+        }
+      ]
+    },
+    {
+      "word": "AVRA",
+      "meaning": "Parola verificata nel dizionario italiano (avrà) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "AV",
+          "name": "Avellino"
+        },
+        {
+          "code": "RA",
+          "name": "Ravenna"
+        }
+      ]
+    },
+    {
+      "word": "AVRO",
+      "meaning": "Parola verificata nel dizionario italiano (avro) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "AV",
+          "name": "Avellino"
+        },
+        {
+          "code": "RO",
+          "name": "Rovigo"
+        }
+      ]
+    },
+    {
+      "word": "CENA",
+      "meaning": "Parola verificata nel dizionario italiano (cena) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "CE",
+          "name": "Caserta"
+        },
+        {
+          "code": "NA",
+          "name": "Napoli"
+        }
+      ]
+    },
+    {
+      "word": "CERA",
+      "meaning": "Parola verificata nel dizionario italiano (cera) formata dalle sigle delle province.",
+      "segments": [
+        {
+          "code": "CE",
+          "name": "Caserta"
+        },
+        {
+          "code": "RA",
+          "name": "Ravenna"
         }
       ]
     }

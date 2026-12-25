@@ -4,7 +4,7 @@
   "entries": [
     {
       "word": "BEST",
-      "meaning": "Verified DE dictionary word (best) formed from DE subdivision codes.",
+      "meaning": "Verifiziertes deutsches Worterbuchwort (best) aus ISO-3166-2-Landercodes.",
       "segments": [
         {
           "code": "BE",
@@ -18,7 +18,7 @@
     },
     {
       "word": "BETH",
-      "meaning": "Verified DE dictionary word (beth) formed from DE subdivision codes.",
+      "meaning": "Verifiziertes deutsches Worterbuchwort (beth) aus ISO-3166-2-Landercodes.",
       "segments": [
         {
           "code": "BE",
@@ -32,7 +32,7 @@
     },
     {
       "word": "HEBE",
-      "meaning": "Verified DE dictionary word (hebe) formed from DE subdivision codes.",
+      "meaning": "Verifiziertes deutsches Worterbuchwort (hebe) aus ISO-3166-2-Landercodes.",
       "segments": [
         {
           "code": "HE",

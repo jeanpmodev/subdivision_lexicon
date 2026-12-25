@@ -4,7 +4,7 @@
   "entries": [
     {
       "word": "ANAL",
-      "meaning": "Verified ES dictionary word (anal) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (anal) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AN",
@@ -18,7 +18,7 @@
     },
     {
       "word": "ANTE",
-      "meaning": "Verified ES dictionary word (ante) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (ante) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AN",
@@ -32,7 +32,7 @@
     },
     {
       "word": "ANGE",
-      "meaning": "Verified ES dictionary word (ange) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (ange) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AN",
@@ -46,7 +46,7 @@
     },
     {
       "word": "ANNA",
-      "meaning": "Verified ES dictionary word (anna) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (anna) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AN",
@@ -60,7 +60,7 @@
     },
     {
       "word": "ALAN",
-      "meaning": "Verified ES dictionary word (alan) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alan) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -74,7 +74,7 @@
     },
     {
       "word": "ALMA",
-      "meaning": "Verified ES dictionary word (alma) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alma) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -88,7 +88,7 @@
     },
     {
       "word": "ALTO",
-      "meaning": "Verified ES dictionary word (alto) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alto) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -102,7 +102,7 @@
     },
     {
       "word": "ALVA",
-      "meaning": "Verified ES dictionary word (alva) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alva) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -116,7 +116,7 @@
     },
     {
       "word": "ALZA",
-      "meaning": "Verified ES dictionary word (alza) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alza) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -130,7 +130,7 @@
     },
     {
       "word": "ALEX",
-      "meaning": "Verified ES dictionary word (alex) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alex) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -144,7 +144,7 @@
     },
     {
       "word": "ALBA",
-      "meaning": "Verified ES dictionary word (alba) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alba) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -158,7 +158,7 @@
     },
     {
       "word": "ALGA",
-      "meaning": "Verified ES dictionary word (alga) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (alga) formada por codigos provinciales.",
       "segments": [
         {
           "code": "AL",
@@ -172,7 +172,7 @@
     },
     {
       "word": "CAMA",
-      "meaning": "Verified ES dictionary word (cama) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (cama) formada por codigos provinciales.",
       "segments": [
         {
           "code": "CA",
@@ -186,7 +186,7 @@
     },
     {
       "word": "CASE",
-      "meaning": "Verified ES dictionary word (case) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (case) formada por codigos provinciales.",
       "segments": [
         {
           "code": "CA",
@@ -200,7 +200,7 @@
     },
     {
       "word": "CATE",
-      "meaning": "Verified ES dictionary word (cate) formed from ES subdivision codes.",
+      "meaning": "Palabra verificada en el diccionario espanol (cate) formada por codigos provinciales.",
       "segments": [
         {
           "code": "CA",
@@ -209,6 +209,356 @@
         {
           "code": "TE",
           "name": "Teruel"
+        }
+      ]
+    },
+    {
+      "word": "CATO",
+      "meaning": "Palabra verificada en el diccionario espanol (cato) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "TO",
+          "name": "Toledo"
+        }
+      ]
+    },
+    {
+      "word": "CALE",
+      "meaning": "Palabra verificada en el diccionario espanol (cale) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "LE",
+          "name": "León"
+        }
+      ]
+    },
+    {
+      "word": "CASA",
+      "meaning": "Palabra verificada en el diccionario espanol (casa) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "SA",
+          "name": "Salamanca"
+        }
+      ]
+    },
+    {
+      "word": "CASO",
+      "meaning": "Palabra verificada en el diccionario espanol (caso) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "SO",
+          "name": "Soria"
+        }
+      ]
+    },
+    {
+      "word": "CAVA",
+      "meaning": "Palabra verificada en el diccionario espanol (cava) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "VA",
+          "name": "Valladolid"
+        }
+      ]
+    },
+    {
+      "word": "CAZA",
+      "meaning": "Palabra verificada en el diccionario espanol (caza) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "ZA",
+          "name": "Zamora"
+        }
+      ]
+    },
+    {
+      "word": "CAGE",
+      "meaning": "Palabra verificada en el diccionario espanol (cage) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "GE",
+          "name": "Gerona"
+        }
+      ]
+    },
+    {
+      "word": "CAGA",
+      "meaning": "Palabra verificada en el diccionario espanol (caga) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "GA",
+          "name": "Galicia"
+        }
+      ]
+    },
+    {
+      "word": "CAPO",
+      "meaning": "Palabra verificada en el diccionario espanol (capó) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "PO",
+          "name": "Pontevedra"
+        }
+      ]
+    },
+    {
+      "word": "CANA",
+      "meaning": "Palabra verificada en el diccionario espanol (caña) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "NA",
+          "name": "Navarra"
+        }
+      ]
+    },
+    {
+      "word": "CASS",
+      "meaning": "Palabra verificada en el diccionario espanol (cass) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "SS",
+          "name": "Guipúzcoa"
+        }
+      ]
+    },
+    {
+      "word": "COCA",
+      "meaning": "Palabra verificada en el diccionario espanol (coca) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        }
+      ]
+    },
+    {
+      "word": "COMA",
+      "meaning": "Palabra verificada en el diccionario espanol (coma) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "MA",
+          "name": "Málaga"
+        }
+      ]
+    },
+    {
+      "word": "COSE",
+      "meaning": "Palabra verificada en el diccionario espanol (cose) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "SE",
+          "name": "Sevilla"
+        }
+      ]
+    },
+    {
+      "word": "COTO",
+      "meaning": "Palabra verificada en el diccionario espanol (coto) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "TO",
+          "name": "Toledo"
+        }
+      ]
+    },
+    {
+      "word": "COLE",
+      "meaning": "Palabra verificada en el diccionario espanol (cole) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "LE",
+          "name": "León"
+        }
+      ]
+    },
+    {
+      "word": "COSA",
+      "meaning": "Palabra verificada en el diccionario espanol (cosa) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "SA",
+          "name": "Salamanca"
+        }
+      ]
+    },
+    {
+      "word": "COSO",
+      "meaning": "Palabra verificada en el diccionario espanol (coso) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "SO",
+          "name": "Soria"
+        }
+      ]
+    },
+    {
+      "word": "COVA",
+      "meaning": "Palabra verificada en el diccionario espanol (cova) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "VA",
+          "name": "Valladolid"
+        }
+      ]
+    },
+    {
+      "word": "COGE",
+      "meaning": "Palabra verificada en el diccionario espanol (coge) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "GE",
+          "name": "Gerona"
+        }
+      ]
+    },
+    {
+      "word": "COPO",
+      "meaning": "Palabra verificada en el diccionario espanol (copo) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "PO",
+          "name": "Pontevedra"
+        }
+      ]
+    },
+    {
+      "word": "COLO",
+      "meaning": "Palabra verificada en el diccionario espanol (coló) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "LO",
+          "name": "La Rioja"
+        }
+      ]
+    },
+    {
+      "word": "CONA",
+      "meaning": "Palabra verificada en el diccionario espanol (coña) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "CO",
+          "name": "Córdoba"
+        },
+        {
+          "code": "NA",
+          "name": "Navarra"
+        }
+      ]
+    },
+    {
+      "word": "GRAN",
+      "meaning": "Palabra verificada en el diccionario espanol (gran) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "GR",
+          "name": "Granada"
+        },
+        {
+          "code": "AN",
+          "name": "Andalucía"
+        }
+      ]
+    },
+    {
+      "word": "GRAL",
+      "meaning": "Palabra verificada en el diccionario espanol (gral) formada por codigos provinciales.",
+      "segments": [
+        {
+          "code": "GR",
+          "name": "Granada"
+        },
+        {
+          "code": "AL",
+          "name": "Almería"
         }
       ]
     }

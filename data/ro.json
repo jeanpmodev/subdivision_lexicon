@@ -1,0 +1,160 @@
+{
+  "country": "RO",
+  "language": "ro",
+  "entries": [
+    {
+      "word": "ABIL",
+      "meaning": "Cuvant verificat in dictionarul roman (abil) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "AB",
+          "name": "Alba"
+        },
+        {
+          "code": "IL",
+          "name": "Ialomiţa"
+        }
+      ]
+    },
+    {
+      "word": "ABIS",
+      "meaning": "Cuvant verificat in dictionarul roman (abis) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "AB",
+          "name": "Alba"
+        },
+        {
+          "code": "IS",
+          "name": "Iaşi"
+        }
+      ]
+    },
+    {
+      "word": "ARAB",
+      "meaning": "Cuvant verificat in dictionarul roman (arab) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arad"
+        },
+        {
+          "code": "AB",
+          "name": "Alba"
+        }
+      ]
+    },
+    {
+      "word": "ARMS",
+      "meaning": "Cuvant verificat in dictionarul roman (arms) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arad"
+        },
+        {
+          "code": "MS",
+          "name": "Mureş"
+        }
+      ]
+    },
+    {
+      "word": "AGIL",
+      "meaning": "Cuvant verificat in dictionarul roman (agil) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "AG",
+          "name": "Argeş"
+        },
+        {
+          "code": "IL",
+          "name": "Ialomiţa"
+        }
+      ]
+    },
+    {
+      "word": "CLAR",
+      "meaning": "Cuvant verificat in dictionarul roman (clar) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "CL",
+          "name": "Călăraşi"
+        },
+        {
+          "code": "AR",
+          "name": "Arad"
+        }
+      ]
+    },
+    {
+      "word": "ILAR",
+      "meaning": "Cuvant verificat in dictionarul roman (ilar) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "IL",
+          "name": "Ialomiţa"
+        },
+        {
+          "code": "AR",
+          "name": "Arad"
+        }
+      ]
+    },
+    {
+      "word": "OTIS",
+      "meaning": "Cuvant verificat in dictionarul roman (otis) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "OT",
+          "name": "Olt"
+        },
+        {
+          "code": "IS",
+          "name": "Iaşi"
+        }
+      ]
+    },
+    {
+      "word": "PHIL",
+      "meaning": "Cuvant verificat in dictionarul roman (phil) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "PH",
+          "name": "Prahova"
+        },
+        {
+          "code": "IL",
+          "name": "Ialomiţa"
+        }
+      ]
+    },
+    {
+      "word": "TRAG",
+      "meaning": "Cuvant verificat in dictionarul roman (trag) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Teleorman"
+        },
+        {
+          "code": "AG",
+          "name": "Argeş"
+        }
+      ]
+    },
+    {
+      "word": "TRIS",
+      "meaning": "Cuvant verificat in dictionarul roman (tris) format din codurile judetelor.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Teleorman"
+        },
+        {
+          "code": "IS",
+          "name": "Iaşi"
+        }
+      ]
+    }
+  ]
+}

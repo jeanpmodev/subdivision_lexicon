@@ -74,7 +74,7 @@
     },
     {
       "word": "NUPE",
-      "meaning": "Verified EN dictionary word (nupe) formed from CA subdivision codes.",
+      "meaning": "Verified English dictionary word (nupe) formed from Canadian province/territory codes.",
       "segments": [
         {
           "code": "NU",
@@ -88,7 +88,7 @@
     },
     {
       "word": "PEYTON",
-      "meaning": "Verified EN dictionary word (peyton) formed from CA subdivision codes.",
+      "meaning": "Verified English dictionary word (peyton) formed from Canadian province/territory codes.",
       "segments": [
         {
           "code": "PE",

@@ -1,0 +1,566 @@
+{
+  "country": "PL",
+  "language": "pl",
+  "entries": [
+    {
+      "word": "BYKA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (byka) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "BY",
+          "name": "Bydgoszcz"
+        },
+        {
+          "code": "KA",
+          "name": "Katowice"
+        }
+      ]
+    },
+    {
+      "word": "BYKI",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (byki) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "BY",
+          "name": "Bydgoszcz"
+        },
+        {
+          "code": "KI",
+          "name": "Kielce"
+        }
+      ]
+    },
+    {
+      "word": "BYLE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (byle) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "BY",
+          "name": "Bydgoszcz"
+        },
+        {
+          "code": "LE",
+          "name": "Leszno"
+        }
+      ]
+    },
+    {
+      "word": "BYLO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (bylo) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "BY",
+          "name": "Bydgoszcz"
+        },
+        {
+          "code": "LO",
+          "name": "Łomia"
+        }
+      ]
+    },
+    {
+      "word": "BYWA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (bywa) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "BY",
+          "name": "Bydgoszcz"
+        },
+        {
+          "code": "WA",
+          "name": "Warszawa"
+        }
+      ]
+    },
+    {
+      "word": "CHOP",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (chop) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chełm"
+        },
+        {
+          "code": "OP",
+          "name": "Opole"
+        }
+      ]
+    },
+    {
+      "word": "CIOS",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (cios) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "CI",
+          "name": "Ciechanów"
+        },
+        {
+          "code": "OS",
+          "name": "Ostrołeka"
+        }
+      ]
+    },
+    {
+      "word": "CIPO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (cipo) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "CI",
+          "name": "Ciechanów"
+        },
+        {
+          "code": "PO",
+          "name": "Poznań"
+        }
+      ]
+    },
+    {
+      "word": "CZCI",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (czci) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "CZ",
+          "name": "Czestochowa"
+        },
+        {
+          "code": "CI",
+          "name": "Ciechanów"
+        }
+      ]
+    },
+    {
+      "word": "ELKA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (elka) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "EL",
+          "name": "Elblag"
+        },
+        {
+          "code": "KA",
+          "name": "Katowice"
+        }
+      ]
+    },
+    {
+      "word": "ELLE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (elle) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "EL",
+          "name": "Elblag"
+        },
+        {
+          "code": "LE",
+          "name": "Leszno"
+        }
+      ]
+    },
+    {
+      "word": "ELSE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (else) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "EL",
+          "name": "Elblag"
+        },
+        {
+          "code": "SE",
+          "name": "Siedlce"
+        }
+      ]
+    },
+    {
+      "word": "GOLD",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (gold) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Gorzów"
+        },
+        {
+          "code": "LD",
+          "name": "Łódź"
+        }
+      ]
+    },
+    {
+      "word": "GORA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (góra) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Gorzów"
+        },
+        {
+          "code": "RA",
+          "name": "Radom"
+        }
+      ]
+    },
+    {
+      "word": "GOTO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (goto) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Gorzów"
+        },
+        {
+          "code": "TO",
+          "name": "Toruń"
+        }
+      ]
+    },
+    {
+      "word": "KAKO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kako) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        }
+      ]
+    },
+    {
+      "word": "KALE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kale) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "LE",
+          "name": "Leszno"
+        }
+      ]
+    },
+    {
+      "word": "KARA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kara) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "RA",
+          "name": "Radom"
+        }
+      ]
+    },
+    {
+      "word": "KARZ",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (karz) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "RZ",
+          "name": "Rzeszów"
+        }
+      ]
+    },
+    {
+      "word": "KASE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kasę) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "SE",
+          "name": "Siedlce"
+        }
+      ]
+    },
+    {
+      "word": "KASK",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kask) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "SK",
+          "name": "Skierniewice"
+        }
+      ]
+    },
+    {
+      "word": "KATA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kąta) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "TA",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "word": "KATO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kato) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "TO",
+          "name": "Toruń"
+        }
+      ]
+    },
+    {
+      "word": "KAWA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kawa) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "WA",
+          "name": "Warszawa"
+        }
+      ]
+    },
+    {
+      "word": "KAZA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (każą) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Katowice"
+        },
+        {
+          "code": "ZA",
+          "name": "Zamość"
+        }
+      ]
+    },
+    {
+      "word": "KICI",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kici) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KI",
+          "name": "Kielce"
+        },
+        {
+          "code": "CI",
+          "name": "Ciechanów"
+        }
+      ]
+    },
+    {
+      "word": "KILO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kilo) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KI",
+          "name": "Kielce"
+        },
+        {
+          "code": "LO",
+          "name": "Łomia"
+        }
+      ]
+    },
+    {
+      "word": "KIRA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kira) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KI",
+          "name": "Kielce"
+        },
+        {
+          "code": "RA",
+          "name": "Radom"
+        }
+      ]
+    },
+    {
+      "word": "KOCI",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (koci) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "CI",
+          "name": "Ciechanów"
+        }
+      ]
+    },
+    {
+      "word": "KOGO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kogo) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "GO",
+          "name": "Gorzów"
+        }
+      ]
+    },
+    {
+      "word": "KOKA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (koka) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "KA",
+          "name": "Katowice"
+        }
+      ]
+    },
+    {
+      "word": "KOKI",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (koki) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "KI",
+          "name": "Kielce"
+        }
+      ]
+    },
+    {
+      "word": "KOLE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kole) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "LE",
+          "name": "Leszno"
+        }
+      ]
+    },
+    {
+      "word": "KOLO",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kolo) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "LO",
+          "name": "Łomia"
+        }
+      ]
+    },
+    {
+      "word": "KORA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kora) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "RA",
+          "name": "Radom"
+        }
+      ]
+    },
+    {
+      "word": "KOSE",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kosę) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "SE",
+          "name": "Siedlce"
+        }
+      ]
+    },
+    {
+      "word": "KOSZ",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kosz) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "SZ",
+          "name": "Szczecin"
+        }
+      ]
+    },
+    {
+      "word": "KOTA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (kota) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "TA",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "word": "KOZA",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (koza) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KO",
+          "name": "Koszalin"
+        },
+        {
+          "code": "ZA",
+          "name": "Zamość"
+        }
+      ]
+    },
+    {
+      "word": "KROL",
+      "meaning": "Zweryfikowane polskie slowo slownikowe (król) utworzone z kodow wojewodztw.",
+      "segments": [
+        {
+          "code": "KR",
+          "name": "Kraków"
+        },
+        {
+          "code": "OL",
+          "name": "Olsztyn"
+        }
+      ]
+    }
+  ]
+}

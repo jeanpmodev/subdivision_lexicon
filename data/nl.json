@@ -1,0 +1,62 @@
+{
+  "country": "NL",
+  "language": "nl",
+  "entries": [
+    {
+      "word": "FLUT",
+      "meaning": "Geverifieerd Nederlands woordenboekwoord (flut) gevormd uit provinciekodes.",
+      "segments": [
+        {
+          "code": "FL",
+          "name": "Flevoland"
+        },
+        {
+          "code": "UT",
+          "name": "Utrecht"
+        }
+      ]
+    },
+    {
+      "word": "GRUT",
+      "meaning": "Geverifieerd Nederlands woordenboekwoord (grut) gevormd uit provinciekodes.",
+      "segments": [
+        {
+          "code": "GR",
+          "name": "Groningen"
+        },
+        {
+          "code": "UT",
+          "name": "Utrecht"
+        }
+      ]
+    },
+    {
+      "word": "LINH",
+      "meaning": "Geverifieerd Nederlands woordenboekwoord (linh) gevormd uit provinciekodes.",
+      "segments": [
+        {
+          "code": "LI",
+          "name": "Limburg"
+        },
+        {
+          "code": "NH",
+          "name": "Noord-Holland"
+        }
+      ]
+    },
+    {
+      "word": "ZEGE",
+      "meaning": "Geverifieerd Nederlands woordenboekwoord (zege) gevormd uit provinciekodes.",
+      "segments": [
+        {
+          "code": "ZE",
+          "name": "Zeeland"
+        },
+        {
+          "code": "GE",
+          "name": "Gelderland"
+        }
+      ]
+    }
+  ]
+}

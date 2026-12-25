@@ -1,0 +1,566 @@
+{
+  "country": "ID",
+  "language": "id",
+  "entries": [
+    {
+      "word": "YOBE",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (yobe) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "YO",
+          "name": "Yogyakarta"
+        },
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        }
+      ]
+    },
+    {
+      "word": "YORI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (yori) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "YO",
+          "name": "Yogyakarta"
+        },
+        {
+          "code": "RI",
+          "name": "Riau"
+        }
+      ]
+    },
+    {
+      "word": "KAUMAU",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (kaumau) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "KAU",
+          "name": "Kalimantan"
+        },
+        {
+          "code": "MAU",
+          "name": "Maluku"
+        }
+      ]
+    },
+    {
+      "word": "KAUSMU",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (kausmu) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "KAU",
+          "name": "Kalimantan"
+        },
+        {
+          "code": "SMU",
+          "name": "Sumatera"
+        }
+      ]
+    },
+    {
+      "word": "KITT",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (kitt) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "KI",
+          "name": "Kalimantan Timur"
+        },
+        {
+          "code": "TT",
+          "name": "Timor Timur"
+        }
+      ]
+    },
+    {
+      "word": "KIRI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (kiri) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "KI",
+          "name": "Kalimantan Timur"
+        },
+        {
+          "code": "RI",
+          "name": "Riau"
+        }
+      ]
+    },
+    {
+      "word": "KISS",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (kiss) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "KI",
+          "name": "Kalimantan Timur"
+        },
+        {
+          "code": "SS",
+          "name": "Sumatera Selatan"
+        }
+      ]
+    },
+    {
+      "word": "MAULA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (maula) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MAU",
+          "name": "Maluku"
+        },
+        {
+          "code": "LA",
+          "name": "Lampung"
+        }
+      ]
+    },
+    {
+      "word": "MAYO",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (mayo) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "YO",
+          "name": "Yogyakarta"
+        }
+      ]
+    },
+    {
+      "word": "MAKAU",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (makau) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "KAU",
+          "name": "Kalimantan"
+        }
+      ]
+    },
+    {
+      "word": "MAKI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (maki) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "KI",
+          "name": "Kalimantan Timur"
+        }
+      ]
+    },
+    {
+      "word": "MATT",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (matt) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "TT",
+          "name": "Timor Timur"
+        }
+      ]
+    },
+    {
+      "word": "MAST",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (mast) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "ST",
+          "name": "Sulawesi Tengah"
+        }
+      ]
+    },
+    {
+      "word": "MASA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (masa) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        }
+      ]
+    },
+    {
+      "word": "MALA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (mala) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "LA",
+          "name": "Lampung"
+        }
+      ]
+    },
+    {
+      "word": "MARI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (mari) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "RI",
+          "name": "Riau"
+        }
+      ]
+    },
+    {
+      "word": "MASS",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (mass) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maluku"
+        },
+        {
+          "code": "SS",
+          "name": "Sumatera Selatan"
+        }
+      ]
+    },
+    {
+      "word": "BAJI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (baji) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "JI",
+          "name": "Jawa Timur"
+        }
+      ]
+    },
+    {
+      "word": "BAKI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (baki) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "KI",
+          "name": "Kalimantan Timur"
+        }
+      ]
+    },
+    {
+      "word": "BASA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (basa) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        }
+      ]
+    },
+    {
+      "word": "BABE",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (babe) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        }
+      ]
+    },
+    {
+      "word": "BAJA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (baja) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "JA",
+          "name": "Jambi"
+        }
+      ]
+    },
+    {
+      "word": "BALA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (bala) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "LA",
+          "name": "Lampung"
+        }
+      ]
+    },
+    {
+      "word": "BARI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (bari) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "RI",
+          "name": "Riau"
+        }
+      ]
+    },
+    {
+      "word": "BASS",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (bass) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bali"
+        },
+        {
+          "code": "SS",
+          "name": "Sumatera Selatan"
+        }
+      ]
+    },
+    {
+      "word": "NTSB",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (ntsb) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "NT",
+          "name": "Nusa Tenggara Timur"
+        },
+        {
+          "code": "SB",
+          "name": "Sumatera Barat"
+        }
+      ]
+    },
+    {
+      "word": "SAJI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (saji) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "JI",
+          "name": "Jawa Timur"
+        }
+      ]
+    },
+    {
+      "word": "SAKAU",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (sakau) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "KAU",
+          "name": "Kalimantan"
+        }
+      ]
+    },
+    {
+      "word": "SAKI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (saki) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "KI",
+          "name": "Kalimantan Timur"
+        }
+      ]
+    },
+    {
+      "word": "SAMA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (sama) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "MA",
+          "name": "Maluku"
+        }
+      ]
+    },
+    {
+      "word": "SABA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (saba) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "BA",
+          "name": "Bali"
+        }
+      ]
+    },
+    {
+      "word": "SANT",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (sant) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "NT",
+          "name": "Nusa Tenggara Timur"
+        }
+      ]
+    },
+    {
+      "word": "SABE",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (sabe) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        }
+      ]
+    },
+    {
+      "word": "SAJA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (saja) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "JA",
+          "name": "Jambi"
+        }
+      ]
+    },
+    {
+      "word": "SALA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (sala) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "LA",
+          "name": "Lampung"
+        }
+      ]
+    },
+    {
+      "word": "SARI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (sari) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "SA",
+          "name": "Sulawesi Utara"
+        },
+        {
+          "code": "RI",
+          "name": "Riau"
+        }
+      ]
+    },
+    {
+      "word": "BENT",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (bent) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        },
+        {
+          "code": "NT",
+          "name": "Nusa Tenggara Timur"
+        }
+      ]
+    },
+    {
+      "word": "BEST",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (best) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        },
+        {
+          "code": "ST",
+          "name": "Sulawesi Tengah"
+        }
+      ]
+    },
+    {
+      "word": "BELA",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (bela) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        },
+        {
+          "code": "LA",
+          "name": "Lampung"
+        }
+      ]
+    },
+    {
+      "word": "BERI",
+      "meaning": "Kata kamus bahasa Indonesia terverifikasi (beri) dari kode provinsi.",
+      "segments": [
+        {
+          "code": "BE",
+          "name": "Bengkulu"
+        },
+        {
+          "code": "RI",
+          "name": "Riau"
+        }
+      ]
+    }
+  ]
+}

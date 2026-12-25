@@ -4,7 +4,7 @@
   "entries": [
     {
       "word": "ACAL",
-      "meaning": "Verified PT dictionary word (acal) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (acal) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AC",
@@ -18,7 +18,7 @@
     },
     {
       "word": "ALGO",
-      "meaning": "Verified PT dictionary word (algo) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (algo) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AL",
@@ -32,7 +32,7 @@
     },
     {
       "word": "ALMA",
-      "meaning": "Verified PT dictionary word (alma) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (alma) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AL",
@@ -46,7 +46,7 @@
     },
     {
       "word": "ALPE",
-      "meaning": "Verified PT dictionary word (alpe) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (alpe) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AL",
@@ -60,7 +60,7 @@
     },
     {
       "word": "ALTO",
-      "meaning": "Verified PT dictionary word (alto) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (alto) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AL",
@@ -74,7 +74,7 @@
     },
     {
       "word": "APTO",
-      "meaning": "Verified PT dictionary word (apto) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (apto) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AP",
@@ -88,7 +88,7 @@
     },
     {
       "word": "AMAL",
-      "meaning": "Verified PT dictionary word (amal) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (amal) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AM",
@@ -102,7 +102,7 @@
     },
     {
       "word": "AMPA",
-      "meaning": "Verified PT dictionary word (ampa) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (ampa) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "AM",
@@ -116,7 +116,7 @@
     },
     {
       "word": "BAAL",
-      "meaning": "Verified PT dictionary word (baal) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (baal) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "BA",
@@ -130,7 +130,7 @@
     },
     {
       "word": "BACE",
-      "meaning": "Verified PT dictionary word (bacê) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (bacê) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "BA",
@@ -144,7 +144,7 @@
     },
     {
       "word": "BAGO",
-      "meaning": "Verified PT dictionary word (bago) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (bago) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "BA",
@@ -158,7 +158,7 @@
     },
     {
       "word": "BAMA",
-      "meaning": "Verified PT dictionary word (bamá) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (bamá) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "BA",
@@ -172,7 +172,7 @@
     },
     {
       "word": "BASE",
-      "meaning": "Verified PT dictionary word (base) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (base) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "BA",
@@ -186,7 +186,7 @@
     },
     {
       "word": "BATO",
-      "meaning": "Verified PT dictionary word (bató) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (bató) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "BA",
@@ -200,11 +200,361 @@
     },
     {
       "word": "CEBA",
-      "meaning": "Verified PT dictionary word (ceba) formed from BR subdivision codes.",
+      "meaning": "Palavra verificada no dicionario portugues (ceba) formada por siglas de estados do Brasil.",
       "segments": [
         {
           "code": "CE",
           "name": "Ceará"
+        },
+        {
+          "code": "BA",
+          "name": "Bahia"
+        }
+      ]
+    },
+    {
+      "word": "CEGO",
+      "meaning": "Palavra verificada no dicionario portugues (cego) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "CE",
+          "name": "Ceará"
+        },
+        {
+          "code": "GO",
+          "name": "Goiás"
+        }
+      ]
+    },
+    {
+      "word": "CETO",
+      "meaning": "Palavra verificada no dicionario portugues (ceto) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "CE",
+          "name": "Ceará"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "ESBA",
+      "meaning": "Palavra verificada no dicionario portugues (esbã) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "ES",
+          "name": "Espírito Santo"
+        },
+        {
+          "code": "BA",
+          "name": "Bahia"
+        }
+      ]
+    },
+    {
+      "word": "ESSE",
+      "meaning": "Palavra verificada no dicionario portugues (esse) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "ES",
+          "name": "Espírito Santo"
+        },
+        {
+          "code": "SE",
+          "name": "Sergipe"
+        }
+      ]
+    },
+    {
+      "word": "ESTO",
+      "meaning": "Palavra verificada no dicionario portugues (esto) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "ES",
+          "name": "Espírito Santo"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "GOAL",
+      "meaning": "Palavra verificada no dicionario portugues (goal) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Goiás"
+        },
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        }
+      ]
+    },
+    {
+      "word": "GOES",
+      "meaning": "Palavra verificada no dicionario portugues (goês) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Goiás"
+        },
+        {
+          "code": "ES",
+          "name": "Espírito Santo"
+        }
+      ]
+    },
+    {
+      "word": "GOMA",
+      "meaning": "Palavra verificada no dicionario portugues (goma) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Goiás"
+        },
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        }
+      ]
+    },
+    {
+      "word": "GOTO",
+      "meaning": "Palavra verificada no dicionario portugues (goto) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "GO",
+          "name": "Goiás"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "MABA",
+      "meaning": "Palavra verificada no dicionario portugues (maba) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "BA",
+          "name": "Bahia"
+        }
+      ]
+    },
+    {
+      "word": "MACE",
+      "meaning": "Palavra verificada no dicionario portugues (macé) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "CE",
+          "name": "Ceará"
+        }
+      ]
+    },
+    {
+      "word": "MAES",
+      "meaning": "Palavra verificada no dicionario portugues (mães) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "ES",
+          "name": "Espírito Santo"
+        }
+      ]
+    },
+    {
+      "word": "MAGO",
+      "meaning": "Palavra verificada no dicionario portugues (mago) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "GO",
+          "name": "Goiás"
+        }
+      ]
+    },
+    {
+      "word": "MAPA",
+      "meaning": "Palavra verificada no dicionario portugues (mapa) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "PA",
+          "name": "Pará"
+        }
+      ]
+    },
+    {
+      "word": "MAPE",
+      "meaning": "Palavra verificada no dicionario portugues (mapé) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "PE",
+          "name": "Pernambuco"
+        }
+      ]
+    },
+    {
+      "word": "MATO",
+      "meaning": "Palavra verificada no dicionario portugues (mato) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "PABA",
+      "meaning": "Palavra verificada no dicionario portugues (paba) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PA",
+          "name": "Pará"
+        },
+        {
+          "code": "BA",
+          "name": "Bahia"
+        }
+      ]
+    },
+    {
+      "word": "PACE",
+      "meaning": "Palavra verificada no dicionario portugues (pacé) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PA",
+          "name": "Pará"
+        },
+        {
+          "code": "CE",
+          "name": "Ceará"
+        }
+      ]
+    },
+    {
+      "word": "PAES",
+      "meaning": "Palavra verificada no dicionario portugues (paes) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PA",
+          "name": "Pará"
+        },
+        {
+          "code": "ES",
+          "name": "Espírito Santo"
+        }
+      ]
+    },
+    {
+      "word": "PAGO",
+      "meaning": "Palavra verificada no dicionario portugues (pago) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PA",
+          "name": "Pará"
+        },
+        {
+          "code": "GO",
+          "name": "Goiás"
+        }
+      ]
+    },
+    {
+      "word": "PAMA",
+      "meaning": "Palavra verificada no dicionario portugues (pama) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PA",
+          "name": "Pará"
+        },
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        }
+      ]
+    },
+    {
+      "word": "PATO",
+      "meaning": "Palavra verificada no dicionario portugues (pato) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PA",
+          "name": "Pará"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "PRAM",
+      "meaning": "Palavra verificada no dicionario portugues (pram) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PR",
+          "name": "Paraná"
+        },
+        {
+          "code": "AM",
+          "name": "Amazonas"
+        }
+      ]
+    },
+    {
+      "word": "PEAL",
+      "meaning": "Palavra verificada no dicionario portugues (peal) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pernambuco"
+        },
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        }
+      ]
+    },
+    {
+      "word": "PEBA",
+      "meaning": "Palavra verificada no dicionario portugues (peba) formada por siglas de estados do Brasil.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pernambuco"
         },
         {
           "code": "BA",

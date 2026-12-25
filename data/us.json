@@ -18,7 +18,7 @@
     },
     {
       "word": "ALCA",
-      "meaning": "Verified EN dictionary word (alca) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (alca) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AL",
@@ -60,7 +60,7 @@
     },
     {
       "word": "ALIN",
-      "meaning": "Verified EN dictionary word (alin) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (alin) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AL",
@@ -74,7 +74,7 @@
     },
     {
       "word": "ALIA",
-      "meaning": "Verified EN dictionary word (alia) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (alia) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AL",
@@ -88,7 +88,7 @@
     },
     {
       "word": "ALKY",
-      "meaning": "Verified EN dictionary word (alky) formed from US subdivision codes.",
+      "meaning": "Alternative spelling of alkie.",
       "segments": [
         {
           "code": "AL",
@@ -102,7 +102,7 @@
     },
     {
       "word": "ALME",
-      "meaning": "Verified EN dictionary word (alme) formed from US subdivision codes.",
+      "meaning": "Alternative form of almah.",
       "segments": [
         {
           "code": "AL",
@@ -116,7 +116,7 @@
     },
     {
       "word": "ALMA",
-      "meaning": "Verified EN dictionary word (alma) formed from US subdivision codes.",
+      "meaning": "An Egyptian female singer or dancing girl employed for entertainment or as a professional mourner.",
       "segments": [
         {
           "code": "AL",
@@ -130,7 +130,7 @@
     },
     {
       "word": "ALMS",
-      "meaning": "Verified EN dictionary word (alms) formed from US subdivision codes.",
+      "meaning": "Something given to the poor as charity, such as money, clothing or food.",
       "segments": [
         {
           "code": "AL",
@@ -144,7 +144,7 @@
     },
     {
       "word": "ALAS",
-      "meaning": "Verified EN dictionary word (alas) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (alas) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AL",
@@ -158,7 +158,7 @@
     },
     {
       "word": "ALUM",
-      "meaning": "Verified EN dictionary word (alum) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (alum) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AL",
@@ -172,7 +172,7 @@
     },
     {
       "word": "AKAL",
-      "meaning": "Verified EN dictionary word (akal) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (akal) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AK",
@@ -186,7 +186,7 @@
     },
     {
       "word": "AKIN",
-      "meaning": "Verified EN dictionary word (akin) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (akin) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AK",
@@ -200,7 +200,7 @@
     },
     {
       "word": "AKIA",
-      "meaning": "Verified EN dictionary word (akia) formed from US subdivision codes.",
+      "meaning": "Verified English dictionary word (akia) formed from US state abbreviations.",
       "segments": [
         {
           "code": "AK",
@@ -209,6 +209,356 @@
         {
           "code": "IA",
           "name": "Iowa"
+        }
+      ]
+    },
+    {
+      "word": "ARAK",
+      "meaning": "Verified English dictionary word (arak) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        }
+      ]
+    },
+    {
+      "word": "ARCA",
+      "meaning": "Verified English dictionary word (arca) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        }
+      ]
+    },
+    {
+      "word": "ARCO",
+      "meaning": "Verified English dictionary word (arco) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        }
+      ]
+    },
+    {
+      "word": "ARID",
+      "meaning": "Verified English dictionary word (arid) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        }
+      ]
+    },
+    {
+      "word": "ARIL",
+      "meaning": "Verified English dictionary word (aril) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        }
+      ]
+    },
+    {
+      "word": "ARIA",
+      "meaning": "Verified English dictionary word (aria) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        }
+      ]
+    },
+    {
+      "word": "ARKS",
+      "meaning": "Verified English dictionary word (arks) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        }
+      ]
+    },
+    {
+      "word": "ARMS",
+      "meaning": "Verified English dictionary word (arms) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        }
+      ]
+    },
+    {
+      "word": "ARNE",
+      "meaning": "Verified English dictionary word (arne) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        }
+      ]
+    },
+    {
+      "word": "ARRI",
+      "meaning": "Verified English dictionary word (arri) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        }
+      ]
+    },
+    {
+      "word": "ARUM",
+      "meaning": "Verified English dictionary word (arum) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "UM",
+          "name": "United States Minor Outlying Islands"
+        }
+      ]
+    },
+    {
+      "word": "CADE",
+      "meaning": "Verified English dictionary word (cade) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        }
+      ]
+    },
+    {
+      "word": "CAID",
+      "meaning": "Verified English dictionary word (caid) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        }
+      ]
+    },
+    {
+      "word": "CAIN",
+      "meaning": "Verified English dictionary word (cain) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        }
+      ]
+    },
+    {
+      "word": "CAKY",
+      "meaning": "Verified English dictionary word (caky) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        }
+      ]
+    },
+    {
+      "word": "CAME",
+      "meaning": "Verified English dictionary word (came) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        }
+      ]
+    },
+    {
+      "word": "CAMS",
+      "meaning": "Verified English dictionary word (cams) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        }
+      ]
+    },
+    {
+      "word": "CANE",
+      "meaning": "Verified English dictionary word (cane) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        }
+      ]
+    },
+    {
+      "word": "CANY",
+      "meaning": "Verified English dictionary word (cany) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        }
+      ]
+    },
+    {
+      "word": "CANC",
+      "meaning": "Verified English dictionary word (canc) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        }
+      ]
+    },
+    {
+      "word": "CAND",
+      "meaning": "Verified English dictionary word (cand) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        }
+      ]
+    },
+    {
+      "word": "CAPA",
+      "meaning": "Verified English dictionary word (capa) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        }
+      ]
+    },
+    {
+      "word": "CAVA",
+      "meaning": "Verified English dictionary word (cava) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        }
+      ]
+    },
+    {
+      "word": "CAMP",
+      "meaning": "Verified English dictionary word (camp) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "MP",
+          "name": "Northern Mariana Islands"
+        }
+      ]
+    },
+    {
+      "word": "CAUM",
+      "meaning": "Verified English dictionary word (caum) formed from US state abbreviations.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "UM",
+          "name": "United States Minor Outlying Islands"
         }
       ]
     }

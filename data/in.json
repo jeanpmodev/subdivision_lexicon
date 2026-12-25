@@ -1,0 +1,622 @@
+{
+  "country": "IN",
+  "language": "en",
+  "entries": [
+    {
+      "word": "APAR",
+      "meaning": "A three-banded armadillo (Tolypeutes matacus)",
+      "segments": [
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        },
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "ARCH",
+      "meaning": "Verified English dictionary word (arch) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        }
+      ]
+    },
+    {
+      "word": "ASAP",
+      "meaning": "Alternative letter-case form of ASAP.",
+      "segments": [
+        {
+          "code": "AS",
+          "name": "Assam"
+        },
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "ASOR",
+      "meaning": "Verified English dictionary word (asor) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AS",
+          "name": "Assam"
+        },
+        {
+          "code": "OR",
+          "name": "Orissa"
+        }
+      ]
+    },
+    {
+      "word": "ASTR",
+      "meaning": "Abbreviation of astrology.",
+      "segments": [
+        {
+          "code": "AS",
+          "name": "Assam"
+        },
+        {
+          "code": "TR",
+          "name": "Tripura"
+        }
+      ]
+    },
+    {
+      "word": "ASPY",
+      "meaning": "Alternative form of AsPy.",
+      "segments": [
+        {
+          "code": "AS",
+          "name": "Assam"
+        },
+        {
+          "code": "PY",
+          "name": "Pondicherry"
+        }
+      ]
+    },
+    {
+      "word": "BRAS",
+      "meaning": "plural of bra",
+      "segments": [
+        {
+          "code": "BR",
+          "name": "Bihar"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "BRAN",
+      "meaning": "The broken coat of the seed of wheat, rye, or other cereal grain, separated from the flour or meal by sifting or bolting; the coarse, chaffy part of ground grain.",
+      "segments": [
+        {
+          "code": "BR",
+          "name": "Bihar"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        }
+      ]
+    },
+    {
+      "word": "GAMP",
+      "meaning": "An umbrella. .mw-parser-output .defdate{font-size:smaller}",
+      "segments": [
+        {
+          "code": "GA",
+          "name": "Goa"
+        },
+        {
+          "code": "MP",
+          "name": "Madhya Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "GAUP",
+      "meaning": "To stare, gape.",
+      "segments": [
+        {
+          "code": "GA",
+          "name": "Goa"
+        },
+        {
+          "code": "UP",
+          "name": "Uttar Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "GAPY",
+      "meaning": "Verified English dictionary word (gapy) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "GA",
+          "name": "Goa"
+        },
+        {
+          "code": "PY",
+          "name": "Pondicherry"
+        }
+      ]
+    },
+    {
+      "word": "KAAS",
+      "meaning": "Verified English dictionary word (kaas) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "KA",
+          "name": "Karnataka"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "KLAN",
+      "meaning": "Verified English dictionary word (klan) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "KL",
+          "name": "Kerala"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        }
+      ]
+    },
+    {
+      "word": "ORAS",
+      "meaning": "Verified English dictionary word (oras) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "OR",
+          "name": "Orissa"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "ORCH",
+      "meaning": "Verified English dictionary word (orch) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "OR",
+          "name": "Orissa"
+        },
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        }
+      ]
+    },
+    {
+      "word": "ORDN",
+      "meaning": "Verified English dictionary word (ordn) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "OR",
+          "name": "Orissa"
+        },
+        {
+          "code": "DN",
+          "name": "Dadra and Nagar Haveli"
+        }
+      ]
+    },
+    {
+      "word": "TRAP",
+      "meaning": "Verified English dictionary word (trap) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Tripura"
+        },
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "TRAN",
+      "meaning": "Verified English dictionary word (tran) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Tripura"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        }
+      ]
+    },
+    {
+      "word": "UPAS",
+      "meaning": "Verified English dictionary word (upas) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "UP",
+          "name": "Uttar Pradesh"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "ANAS",
+      "meaning": "Verified English dictionary word (anas) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "ANGA",
+      "meaning": "Verified English dictionary word (anga) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "GA",
+          "name": "Goa"
+        }
+      ]
+    },
+    {
+      "word": "CHAP",
+      "meaning": "Verified English dictionary word (chap) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "CHAR",
+      "meaning": "Verified English dictionary word (char) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        }
+      ]
+    },
+    {
+      "word": "CHMN",
+      "meaning": "Verified English dictionary word (chmn) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "MN",
+          "name": "Manipur"
+        }
+      ]
+    },
+    {
+      "word": "CHAN",
+      "meaning": "Verified English dictionary word (chan) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        }
+      ]
+    },
+    {
+      "word": "PYAS",
+      "meaning": "Verified English dictionary word (pyas) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "PY",
+          "name": "Pondicherry"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "ARORAS",
+      "meaning": "Verified English dictionary word (aroras) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "OR",
+          "name": "Orissa"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "ARANGA",
+      "meaning": "Verified English dictionary word (aranga) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "GA",
+          "name": "Goa"
+        }
+      ]
+    },
+    {
+      "word": "ASHPAN",
+      "meaning": "Verified English dictionary word (ashpan) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AS",
+          "name": "Assam"
+        },
+        {
+          "code": "HP",
+          "name": "Himachal Pradesh"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        }
+      ]
+    },
+    {
+      "word": "BRANCH",
+      "meaning": "Verified English dictionary word (branch) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "BR",
+          "name": "Bihar"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        }
+      ]
+    },
+    {
+      "word": "TRAPAN",
+      "meaning": "Verified English dictionary word (trapan) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Tripura"
+        },
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        }
+      ]
+    },
+    {
+      "word": "TRAPPY",
+      "meaning": "Verified English dictionary word (trappy) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Tripura"
+        },
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        },
+        {
+          "code": "PY",
+          "name": "Pondicherry"
+        }
+      ]
+    },
+    {
+      "word": "TRANKA",
+      "meaning": "Verified English dictionary word (tranka) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "TR",
+          "name": "Tripura"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "KA",
+          "name": "Karnataka"
+        }
+      ]
+    },
+    {
+      "word": "UPARCH",
+      "meaning": "Verified English dictionary word (uparch) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "UP",
+          "name": "Uttar Pradesh"
+        },
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        }
+      ]
+    },
+    {
+      "word": "ANARCH",
+      "meaning": "Verified English dictionary word (anarch) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        }
+      ]
+    },
+    {
+      "word": "ANCHOR",
+      "meaning": "Verified English dictionary word (anchor) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "OR",
+          "name": "Orissa"
+        }
+      ]
+    },
+    {
+      "word": "CHAPPY",
+      "meaning": "Verified English dictionary word (chappy) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AP",
+          "name": "Andhra Pradesh"
+        },
+        {
+          "code": "PY",
+          "name": "Pondicherry"
+        }
+      ]
+    },
+    {
+      "word": "CHARAS",
+      "meaning": "Verified English dictionary word (charas) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "AS",
+          "name": "Assam"
+        }
+      ]
+    },
+    {
+      "word": "CHARKA",
+      "meaning": "Verified English dictionary word (charka) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AR",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "code": "KA",
+          "name": "Karnataka"
+        }
+      ]
+    },
+    {
+      "word": "CHANGA",
+      "meaning": "Verified English dictionary word (changa) formed from Indian state/territory codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chandigarh"
+        },
+        {
+          "code": "AN",
+          "name": "Andaman and Nicobar Islands"
+        },
+        {
+          "code": "GA",
+          "name": "Goa"
+        }
+      ]
+    }
+  ]
+}

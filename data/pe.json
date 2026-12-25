@@ -1,0 +1,34 @@
+{
+  "country": "PE",
+  "language": "es",
+  "entries": [
+    {
+      "word": "PASCAL",
+      "meaning": "Palabra verificada en el diccionario espanol (pascal) formada por codigos regionales.",
+      "segments": [
+        {
+          "code": "PAS",
+          "name": "Pasco"
+        },
+        {
+          "code": "CAL",
+          "name": "El Callao"
+        }
+      ]
+    },
+    {
+      "word": "PASARE",
+      "meaning": "Palabra verificada en el diccionario espanol (pasaré) formada por codigos regionales.",
+      "segments": [
+        {
+          "code": "PAS",
+          "name": "Pasco"
+        },
+        {
+          "code": "ARE",
+          "name": "Arequipa"
+        }
+      ]
+    }
+  ]
+}

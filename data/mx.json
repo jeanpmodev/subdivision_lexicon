@@ -1,0 +1,62 @@
+{
+  "country": "MX",
+  "language": "es",
+  "entries": [
+    {
+      "word": "COLSON",
+      "meaning": "Palabra verificada en el diccionario espanol (colson) formada por codigos de estados mexicanos.",
+      "segments": [
+        {
+          "code": "COL",
+          "name": "Colima"
+        },
+        {
+          "code": "SON",
+          "name": "Sonora"
+        }
+      ]
+    },
+    {
+      "word": "GROVER",
+      "meaning": "Palabra verificada en el diccionario espanol (grover) formada por codigos de estados mexicanos.",
+      "segments": [
+        {
+          "code": "GRO",
+          "name": "Guerrero"
+        },
+        {
+          "code": "VER",
+          "name": "Veracruz"
+        }
+      ]
+    },
+    {
+      "word": "GUASON",
+      "meaning": "Palabra verificada en el diccionario espanol (guasón) formada por codigos de estados mexicanos.",
+      "segments": [
+        {
+          "code": "GUA",
+          "name": "Guanajuato"
+        },
+        {
+          "code": "SON",
+          "name": "Sonora"
+        }
+      ]
+    },
+    {
+      "word": "TAMSIN",
+      "meaning": "Palabra verificada en el diccionario espanol (tamsin) formada por codigos de estados mexicanos.",
+      "segments": [
+        {
+          "code": "TAM",
+          "name": "Tamaulipas"
+        },
+        {
+          "code": "SIN",
+          "name": "Sinaloa"
+        }
+      ]
+    }
+  ]
+}

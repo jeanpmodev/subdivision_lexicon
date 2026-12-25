@@ -9,7 +9,8 @@
     #map { flex: 2; height: 100%; background: #0b1120; }
     #panel { flex: 1; padding: 24px; overflow-y: auto; border-left: 1px solid #1e293b; }
     .card { background: #1e293b; padding: 16px; border-radius: 8px; margin-bottom: 16px; border: 1px solid #334155; }
-    .badge { display: inline-block; background: #0284c7; color: #f8fafc; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; margin-right: 6px; margin-bottom: 6px; cursor: pointer; }
+    .badge { display: inline-block; background: #0284c7; color: #f8fafc; padding: 5px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; margin-right: 6px; margin-bottom: 6px; cursor: pointer; border: none; }
+    .badge:hover { background: #38bdf8; color: #0f172a; }
     img { width: 100%; border-radius: 6px; margin-top: 10px; }
   </style>
 </head>
@@ -17,7 +18,7 @@
   <div id="map"></div>
   <div id="panel">
     <h2>Subdivision Lexicon</h2>
-    <p>Click any highlighted country on the map to inspect local words formed by its state/province codes.</p>
+    <p>Click any highlighted country on the map or select a badge below to inspect local words formed by its state/province codes.</p>
     <div id="indexed-list" style="margin-bottom: 16px;"></div>
     <div id="results"></div>
   </div>
@@ -53,34 +54,45 @@
         container.innerHTML = `<p>Country code not mapped.</p>`;
         return;
       }
+      const code = iso2.toUpperCase();
+      container.innerHTML = `<p style="color:#94a3b8;">Loading ${code}...</p>`;
       try {
-        const res = await fetch(`./data/${iso2.toLowerCase()}.json`);
-        if (!res.ok) throw new Error('No entries');
+        const res = await fetch(`data/${code.toLowerCase()}.json`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
-        container.innerHTML = `<h3>${data.country} (${data.language.toUpperCase()}) · ${data.entries.length} words</h3>` +
-          data.entries.map(item => `
+        const entries = Array.isArray(data.entries) ? data.entries : [];
+        if (entries.length === 0) {
+          container.innerHTML = `<p>No words indexed for ${code} yet.</p>`;
+          return;
+        }
+        container.innerHTML = `<h3>${data.country || code} (${(data.language || '').toUpperCase()}) · ${entries.length} words</h3>` +
+          entries.map(item => `
             <div class="card">
               <h4 style="margin:0 0 8px 0; color:#38bdf8;">${item.word}</h4>
               <p style="margin:0 0 8px 0; font-size:14px;"><strong>Formula:</strong> ${item.breakdown}</p>
               <p style="margin:0; font-size:14px; color:#cbd5e1;">${item.meaning}</p>
-              <img src="./svg/${iso2.toLowerCase()}_${item.word.toLowerCase()}.svg" alt="${item.word}" />
+              <img src="svg/${code.toLowerCase()}_${item.word.toLowerCase()}.svg" alt="${item.word}" onerror="this.style.display='none'" />
             </div>
           `).join('');
-      } catch {
-        container.innerHTML = `<p>No words indexed for ${iso2} yet.</p>`;
+      } catch (err) {
+        container.innerHTML = `<p>No words indexed for ${code} yet.</p>`;
       }
     }
 
     async function initMap() {
       try {
-        const idxRes = await fetch('./data/index.json');
+        const idxRes = await fetch('data/index.json');
         if (idxRes.ok) {
           indexedCountries = await idxRes.json();
           const listEl = document.getElementById('indexed-list');
           listEl.innerHTML = '<div style="font-size:12px; color:#94a3b8; margin-bottom:6px;">Indexed countries:</div>' +
             Object.keys(indexedCountries).map(code =>
-              `<span class="badge" onclick="loadCountry('${code}')">${code} (${indexedCountries[code]})</span>`
+              `<button type="button" class="badge" data-code="${code}">${code} (${indexedCountries[code]})</button>`
             ).join('');
+
+          listEl.querySelectorAll('button[data-code]').forEach(btn => {
+            btn.addEventListener('click', () => loadCountry(btn.getAttribute('data-code')));
+          });
         }
       } catch (e) {}
 
@@ -105,7 +117,7 @@
         }
       }).addTo(map);
 
-      if (indexedCountries['BR']) loadCountry('BR');
+      loadCountry('BR');
     }
 
     initMap();

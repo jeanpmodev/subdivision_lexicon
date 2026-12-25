@@ -6,9 +6,10 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <style>
     body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; height: 100vh; }
-    #map { flex: 2; height: 100%; }
+    #map { flex: 2; height: 100%; background: #0b1120; }
     #panel { flex: 1; padding: 24px; overflow-y: auto; border-left: 1px solid #1e293b; }
-    .card { background: #1e293b; padding: 16px; border-radius: 8px; margin-bottom: 16px; }
+    .card { background: #1e293b; padding: 16px; border-radius: 8px; margin-bottom: 16px; border: 1px solid #334155; }
+    .badge { display: inline-block; background: #0284c7; color: #f8fafc; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; margin-right: 6px; margin-bottom: 6px; cursor: pointer; }
     img { width: 100%; border-radius: 6px; margin-top: 10px; }
   </style>
 </head>
@@ -17,44 +18,85 @@
   <div id="panel">
     <h2>Subdivision Lexicon</h2>
     <p>Click any highlighted country on the map to inspect local words formed by its state/province codes.</p>
+    <div id="indexed-list" style="margin-bottom: 16px;"></div>
     <div id="results"></div>
   </div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
-    const map = L.map('map').setView([15, 0], 2);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png').addTo(map);
+    const ISO3_TO_ISO2 = {
+      BRA: "BR", USA: "US", CAN: "CA", DEU: "DE", ESP: "ES", FRA: "FR", ITA: "IT",
+      ARG: "AR", AUS: "AU", AUT: "AT", BEL: "BE", BOL: "BO", CHE: "CH", CHL: "CL",
+      CHN: "CN", COL: "CO", CUB: "CU", DNK: "DK", EGY: "EG", FIN: "FI", GBR: "GB",
+      GRC: "GR", HUN: "HU", IDN: "ID", IND: "IN", IRL: "IE", ISR: "IL", JPN: "JP",
+      KOR: "KR", MEX: "MX", NLD: "NL", NOR: "NO", NZL: "NZ", PER: "PE", PHL: "PH",
+      POL: "PL", PRT: "PT", ROU: "RO", RUS: "RU", SAU: "SA", SWE: "SE", THA: "TH",
+      TUR: "TR", UKR: "UA", URY: "UY", VEN: "VE", ZAF: "ZA"
+    };
 
-    // Fetches pre-compiled country JSON and renders cards with SVG previews.
+    const map = L.map('map', { zoomControl: true, attributionControl: false }).setView([18, 0], 2);
+    let indexedCountries = {};
+
     async function loadCountry(iso2) {
       const container = document.getElementById('results');
+      if (!iso2) {
+        container.innerHTML = `<p>Country code not mapped.</p>`;
+        return;
+      }
       try {
         const res = await fetch(`./data/${iso2.toLowerCase()}.json`);
         if (!res.ok) throw new Error('No entries');
         const data = await res.json();
-        container.innerHTML = data.entries.map(item => `
-          <div class="card">
-            <h3>${item.word} (${data.country})</h3>
-            <p><strong>Formula:</strong> ${item.breakdown}</p>
-            <p>${item.meaning}</p>
-            <img src="./svg/${iso2.toLowerCase()}_${item.word.toLowerCase()}.svg" alt="${item.word}" />
-          </div>
-        `).join('');
+        container.innerHTML = `<h3>${data.country} (${data.language.toUpperCase()}) · ${data.entries.length} words</h3>` +
+          data.entries.map(item => `
+            <div class="card">
+              <h4 style="margin:0 0 8px 0; color:#38bdf8;">${item.word}</h4>
+              <p style="margin:0 0 8px 0; font-size:14px;"><strong>Formula:</strong> ${item.breakdown}</p>
+              <p style="margin:0; font-size:14px; color:#cbd5e1;">${item.meaning}</p>
+              <img src="./svg/${iso2.toLowerCase()}_${item.word.toLowerCase()}.svg" alt="${item.word}" />
+            </div>
+          `).join('');
       } catch {
         container.innerHTML = `<p>No words indexed for ${iso2} yet.</p>`;
       }
     }
 
-    // Loads world GeoJSON boundaries and binds click events to ISO2 country codes.
-    fetch('https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json')
-      .then(r => r.json())
-      .then(geo => {
-        L.geoJSON(geo, {
-          style: { color: '#38bdf8', weight: 1, fillOpacity: 0.15 },
-          onEachFeature: (feature, layer) => {
-            layer.on('click', () => loadCountry(feature.id.slice(0, 2)));
-          }
-        }).addTo(map);
-      });
+    async function initMap() {
+      try {
+        const idxRes = await fetch('./data/index.json');
+        if (idxRes.ok) {
+          indexedCountries = await idxRes.json();
+          const listEl = document.getElementById('indexed-list');
+          listEl.innerHTML = '<div style="font-size:12px; color:#94a3b8; margin-bottom:6px;">Indexed countries:</div>' +
+            Object.keys(indexedCountries).map(code =>
+              `<span class="badge" onclick="loadCountry('${code}')">${code} (${indexedCountries[code]})</span>`
+            ).join('');
+        }
+      } catch (e) {}
+
+      const geoRes = await fetch('https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json');
+      const geo = await geoRes.json();
+
+      L.geoJSON(geo, {
+        style: (feature) => {
+          const iso2 = ISO3_TO_ISO2[feature.id];
+          const hasData = iso2 && indexedCountries[iso2];
+          return {
+            color: hasData ? '#38bdf8' : '#334155',
+            weight: hasData ? 1.5 : 0.8,
+            fillColor: hasData ? '#0284c7' : '#1e293b',
+            fillOpacity: hasData ? 0.45 : 0.65
+          };
+        },
+        onEachFeature: (feature, layer) => {
+          const iso2 = ISO3_TO_ISO2[feature.id];
+          layer.on('click', () => loadCountry(iso2 || feature.id));
+        }
+      }).addTo(map);
+
+      if (indexedCountries['BR']) loadCountry('BR');
+    }
+
+    initMap();
   </script>
 </body>
 </html>

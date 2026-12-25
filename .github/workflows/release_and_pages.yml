@@ -4,11 +4,9 @@ on:
   push:
     branches: [main]
     tags: ["v*"]
-  pull_request:
-    branches: [main]
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -16,41 +14,39 @@ jobs:
   quality:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
-      - name: Run Minitest suite
-        run: ruby -Ilib -Itest test/subdivision_lexicon_test.rb
-      - name: Validate RBS type signatures
-        run: rbs -Isig validate --silent
-      - name: Build RubyGem artifact
-        run: gem build subdivision_lexicon.gemspec
+      - run: bundle exec rake test
+      - run: rbs -Isig validate --silent
 
   pages:
     needs: quality
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
       - run: ruby bin/subdivision_lexicon build dist
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
 
   publish-gem:
     needs: quality
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
-      - uses: rubygems/release-gem@v1
+      - uses: rubygems/configure-rubygems-credentials@v1
         with:
           owner: "259702"
+      - run: gem build subdivision_lexicon.gemspec && gem push subdivision_lexicon-*.gem

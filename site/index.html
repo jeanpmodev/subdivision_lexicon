@@ -5,7 +5,7 @@
   <title>Subdivision Lexicon — World Map</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <style>
-    body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; height: 100vh; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; height: 100vh; overflow: hidden; }
     #map { flex: 2; height: 100%; background: #0b1120; }
     #panel { flex: 1; padding: 24px; overflow-y: auto; border-left: 1px solid #1e293b; }
     .card { background: #1e293b; padding: 16px; border-radius: 8px; margin-bottom: 16px; border: 1px solid #334155; }
@@ -33,7 +33,18 @@
       TUR: "TR", UKR: "UA", URY: "UY", VEN: "VE", ZAF: "ZA"
     };
 
-    const map = L.map('map', { zoomControl: true, attributionControl: false }).setView([18, 0], 2);
+    const WORLD_BOUNDS = L.latLngBounds(L.latLng(-58, -175), L.latLng(83, 180));
+
+    const map = L.map('map', {
+      zoomControl: true,
+      attributionControl: false,
+      minZoom: 2,
+      maxZoom: 6,
+      maxBounds: WORLD_BOUNDS,
+      maxBoundsViscosity: 1.0,
+      worldCopyJump: false
+    }).setView([18, 0], 2);
+
     let indexedCountries = {};
 
     async function loadCountry(iso2) {
@@ -75,6 +86,7 @@
 
       const geoRes = await fetch('https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json');
       const geo = await geoRes.json();
+      geo.features = geo.features.filter(feature => feature.id !== 'ATA');
 
       L.geoJSON(geo, {
         style: (feature) => {

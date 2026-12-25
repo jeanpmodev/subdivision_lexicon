@@ -1,0 +1,28 @@
+module SubdivisionLexicon
+  type segment = { code: String, name: String }
+
+  class Entry
+    attr_reader country: String
+    attr_reader language: String
+    attr_reader word: String
+    attr_reader meaning: String
+    attr_reader segments: Array[segment]
+
+    def initialize: (country: String, language: String, word: String, meaning: String, segments: Array[segment]) -> void
+    def breakdown: () -> String
+    def to_h: () -> Hash[Symbol, untyped]
+  end
+
+  class SvgRenderer
+    def self.render: (Entry entry) -> String
+  end
+
+  class SiteBuilder
+    def self.build: (output_dir: String, template_dir: String) -> void
+  end
+
+  def self.countries: () -> Array[String]
+  def self.lookup: (country: Symbol | String, ?length: Integer?) -> Array[Entry]
+  def self.to_json: (country: Symbol | String, ?pretty: bool) -> String
+  def self.to_svg: (Entry entry) -> String
+end

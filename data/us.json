@@ -1,0 +1,216 @@
+{
+  "country": "US",
+  "language": "en",
+  "entries": [
+    {
+      "word": "ALAR",
+      "meaning": "Of or relating to the armpit; axillary.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        }
+      ]
+    },
+    {
+      "word": "ALCA",
+      "meaning": "Verified EN dictionary word (alca) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        }
+      ]
+    },
+    {
+      "word": "ALCO",
+      "meaning": "A small South American dog, domesticated by the natives, now thought to be extinct.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        }
+      ]
+    },
+    {
+      "word": "ALGA",
+      "meaning": "Any of many aquatic photosynthetic organisms, including the seaweeds, whose size ranges from a single cell to giant kelps and whose biochemistry and forms are very diverse, some being eukaryotic.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        }
+      ]
+    },
+    {
+      "word": "ALIN",
+      "meaning": "Verified EN dictionary word (alin) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        }
+      ]
+    },
+    {
+      "word": "ALIA",
+      "meaning": "Verified EN dictionary word (alia) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        }
+      ]
+    },
+    {
+      "word": "ALKY",
+      "meaning": "Verified EN dictionary word (alky) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        }
+      ]
+    },
+    {
+      "word": "ALME",
+      "meaning": "Verified EN dictionary word (alme) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        }
+      ]
+    },
+    {
+      "word": "ALMA",
+      "meaning": "Verified EN dictionary word (alma) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        }
+      ]
+    },
+    {
+      "word": "ALMS",
+      "meaning": "Verified EN dictionary word (alms) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        }
+      ]
+    },
+    {
+      "word": "ALAS",
+      "meaning": "Verified EN dictionary word (alas) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AS",
+          "name": "American Samoa"
+        }
+      ]
+    },
+    {
+      "word": "ALUM",
+      "meaning": "Verified EN dictionary word (alum) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "UM",
+          "name": "United States Minor Outlying Islands"
+        }
+      ]
+    },
+    {
+      "word": "AKAL",
+      "meaning": "Verified EN dictionary word (akal) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AL",
+          "name": "Alabama"
+        }
+      ]
+    },
+    {
+      "word": "AKIN",
+      "meaning": "Verified EN dictionary word (akin) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        }
+      ]
+    },
+    {
+      "word": "AKIA",
+      "meaning": "Verified EN dictionary word (akia) formed from US subdivision codes.",
+      "segments": [
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        }
+      ]
+    }
+  ]
+}

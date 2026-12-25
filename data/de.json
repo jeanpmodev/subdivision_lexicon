@@ -1,0 +1,48 @@
+{
+  "country": "DE",
+  "language": "de",
+  "entries": [
+    {
+      "word": "BEST",
+      "meaning": "Verified DE dictionary word (best) formed from DE subdivision codes.",
+      "segments": [
+        {
+          "code": "BE",
+          "name": "Berlin"
+        },
+        {
+          "code": "ST",
+          "name": "Sachsen-Anhalt"
+        }
+      ]
+    },
+    {
+      "word": "BETH",
+      "meaning": "Verified DE dictionary word (beth) formed from DE subdivision codes.",
+      "segments": [
+        {
+          "code": "BE",
+          "name": "Berlin"
+        },
+        {
+          "code": "TH",
+          "name": "Thüringen"
+        }
+      ]
+    },
+    {
+      "word": "HEBE",
+      "meaning": "Verified DE dictionary word (hebe) formed from DE subdivision codes.",
+      "segments": [
+        {
+          "code": "HE",
+          "name": "Hessen"
+        },
+        {
+          "code": "BE",
+          "name": "Berlin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require_relative "../lib/subdivision_lexicon"
+
+# Maps common country names and aliases in Portuguese and English to ISO 3166-1 alpha-2 codes.
+ALIASES = {
+  "brasil" => "BR", "brazil" => "BR", "br" => "BR",
+  "eua" => "US", "usa" => "US", "us" => "US", "united_states" => "US",
+  "canada" => "CA", "ca" => "CA",
+  "alemanha" => "DE", "germany" => "DE", "de" => "DE",
+  "espanha" => "ES", "spain" => "ES", "es" => "ES",
+  "franca" => "FR", "france" => "FR", "fr" => "FR",
+  "italia" => "IT", "italy" => "IT", "it" => "IT"
+}.freeze
+
+# Prints the CLI manual and usage examples to stdout.
+def print_manual
+  puts <<~HELP
+    sublex — SubdivisionLexicon CLI (v0.1.0)
+    Finds dictionary words formed by ISO 3166-2 state/province codes.
+
+    USAGE:
+      sublex <country> [options]
+
+    ARGUMENTS:
+      <country>       ISO2 code or country name (e.g., br, brasil, us, eua, ca, de, es, fr, it)
+
+    OPTIONS:
+      --json          Outputs the raw structured JSON payload instead of formatted text
+      --list          Lists all available country codes in the local dataset
+      -h, --help      Displays this manual
+
+    EXAMPLES:
+      sublex brasil
+      sublex us
+      sublex br --json
+      sublex --list
+  HELP
+end
+
+# Resolves user input into a normalized two-letter ISO country code.
+def resolve_country(input)
+  key = input.to_s.downcase.strip.tr(" ", "_")
+  ALIASES[key] || key.upcase
+end
+
+# Formats and prints uppercase words, breakdown formulas, and meanings to the terminal.
+def render_entries(country_code, entries)
+  if entries.empty?
+    puts "No lexical entries found for '#{country_code}'. Run 'sublex --list' to see supported countries."
+    exit 1
+  end
+
+  puts "=== #{country_code} (#{entries.first.language.upcase}) · #{entries.size} WORDS ===\n\n"
+  entries.each_with_index do |entry, idx|
+    puts "#{idx + 1}. #{entry.word.upcase}"
+    puts "   Formation : #{entry.breakdown}"
+    puts "   Meaning   : #{entry.meaning}\n\n"
+  end
+end
+
+arg = ARGV.shift
+
+if arg.nil? || arg == "-h" || arg == "--help" || arg == "help"
+  print_manual
+  exit 0
+end
+
+if arg == "--list" || arg == "list"
+  puts "Available countries: #{SubdivisionLexicon.countries.join(', ')}"
+  exit 0
+end
+
+country_code = resolve_country(arg)
+as_json = ARGV.include?("--json")
+
+if as_json
+  puts SubdivisionLexicon.to_json(country: country_code, pretty: true)
+else
+  entries = SubdivisionLexicon.lookup(country: country_code)
+  render_entries(country_code, entries)
+end

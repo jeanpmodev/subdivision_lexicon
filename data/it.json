@@ -1,0 +1,216 @@
+{
+  "country": "IT",
+  "language": "it",
+  "entries": [
+    {
+      "word": "CHAN",
+      "meaning": "Verified IT dictionary word (chan) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chieti"
+        },
+        {
+          "code": "AN",
+          "name": "Ancona"
+        }
+      ]
+    },
+    {
+      "word": "CHAT",
+      "meaning": "Verified IT dictionary word (chat) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chieti"
+        },
+        {
+          "code": "AT",
+          "name": "Asti"
+        }
+      ]
+    },
+    {
+      "word": "CHEN",
+      "meaning": "Verified IT dictionary word (chen) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chieti"
+        },
+        {
+          "code": "EN",
+          "name": "Enna"
+        }
+      ]
+    },
+    {
+      "word": "CHAR",
+      "meaning": "Verified IT dictionary word (char) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chieti"
+        },
+        {
+          "code": "AR",
+          "name": "Arezzo"
+        }
+      ]
+    },
+    {
+      "word": "CHAO",
+      "meaning": "Verified IT dictionary word (chao) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "CH",
+          "name": "Chieti"
+        },
+        {
+          "code": "AO",
+          "name": "Aosta (Aoste)"
+        }
+      ]
+    },
+    {
+      "word": "PETE",
+      "meaning": "Verified IT dictionary word (pete) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "TE",
+          "name": "Teramo"
+        }
+      ]
+    },
+    {
+      "word": "PECE",
+      "meaning": "Verified IT dictionary word (pece) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "CE",
+          "name": "Caserta"
+        }
+      ]
+    },
+    {
+      "word": "PENA",
+      "meaning": "Verified IT dictionary word (pena) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "NA",
+          "name": "Napoli"
+        }
+      ]
+    },
+    {
+      "word": "PESA",
+      "meaning": "Verified IT dictionary word (pesa) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "SA",
+          "name": "Salerno"
+        }
+      ]
+    },
+    {
+      "word": "PERA",
+      "meaning": "Verified IT dictionary word (pera) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "RA",
+          "name": "Ravenna"
+        }
+      ]
+    },
+    {
+      "word": "PERE",
+      "meaning": "Verified IT dictionary word (pere) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "RE",
+          "name": "Reggio Emilia"
+        }
+      ]
+    },
+    {
+      "word": "PELT",
+      "meaning": "Verified IT dictionary word (pelt) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "LT",
+          "name": "Latina"
+        }
+      ]
+    },
+    {
+      "word": "PERI",
+      "meaning": "Verified IT dictionary word (peri) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "RI",
+          "name": "Rieti"
+        }
+      ]
+    },
+    {
+      "word": "PELO",
+      "meaning": "Verified IT dictionary word (pelo) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "LO",
+          "name": "Lodi"
+        }
+      ]
+    },
+    {
+      "word": "PESO",
+      "meaning": "Verified IT dictionary word (peso) formed from IT subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Pescara"
+        },
+        {
+          "code": "SO",
+          "name": "Sondrio"
+        }
+      ]
+    }
+  ]
+}

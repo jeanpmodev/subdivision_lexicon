@@ -1,0 +1,216 @@
+{
+  "country": "ES",
+  "language": "es",
+  "entries": [
+    {
+      "word": "ANAL",
+      "meaning": "Verified ES dictionary word (anal) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andalucía"
+        },
+        {
+          "code": "AL",
+          "name": "Almería"
+        }
+      ]
+    },
+    {
+      "word": "ANTE",
+      "meaning": "Verified ES dictionary word (ante) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andalucía"
+        },
+        {
+          "code": "TE",
+          "name": "Teruel"
+        }
+      ]
+    },
+    {
+      "word": "ANGE",
+      "meaning": "Verified ES dictionary word (ange) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andalucía"
+        },
+        {
+          "code": "GE",
+          "name": "Gerona"
+        }
+      ]
+    },
+    {
+      "word": "ANNA",
+      "meaning": "Verified ES dictionary word (anna) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AN",
+          "name": "Andalucía"
+        },
+        {
+          "code": "NA",
+          "name": "Navarra"
+        }
+      ]
+    },
+    {
+      "word": "ALAN",
+      "meaning": "Verified ES dictionary word (alan) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "AN",
+          "name": "Andalucía"
+        }
+      ]
+    },
+    {
+      "word": "ALMA",
+      "meaning": "Verified ES dictionary word (alma) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "MA",
+          "name": "Málaga"
+        }
+      ]
+    },
+    {
+      "word": "ALTO",
+      "meaning": "Verified ES dictionary word (alto) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "TO",
+          "name": "Toledo"
+        }
+      ]
+    },
+    {
+      "word": "ALVA",
+      "meaning": "Verified ES dictionary word (alva) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "VA",
+          "name": "Valladolid"
+        }
+      ]
+    },
+    {
+      "word": "ALZA",
+      "meaning": "Verified ES dictionary word (alza) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "ZA",
+          "name": "Zamora"
+        }
+      ]
+    },
+    {
+      "word": "ALEX",
+      "meaning": "Verified ES dictionary word (alex) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "EX",
+          "name": "Extremadura"
+        }
+      ]
+    },
+    {
+      "word": "ALBA",
+      "meaning": "Verified ES dictionary word (alba) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "BA",
+          "name": "Badajoz"
+        }
+      ]
+    },
+    {
+      "word": "ALGA",
+      "meaning": "Verified ES dictionary word (alga) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Almería"
+        },
+        {
+          "code": "GA",
+          "name": "Galicia"
+        }
+      ]
+    },
+    {
+      "word": "CAMA",
+      "meaning": "Verified ES dictionary word (cama) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "MA",
+          "name": "Málaga"
+        }
+      ]
+    },
+    {
+      "word": "CASE",
+      "meaning": "Verified ES dictionary word (case) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "SE",
+          "name": "Sevilla"
+        }
+      ]
+    },
+    {
+      "word": "CATE",
+      "meaning": "Verified ES dictionary word (cate) formed from ES subdivision codes.",
+      "segments": [
+        {
+          "code": "CA",
+          "name": "Cádiz"
+        },
+        {
+          "code": "TE",
+          "name": "Teruel"
+        }
+      ]
+    }
+  ]
+}

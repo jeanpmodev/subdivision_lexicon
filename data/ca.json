@@ -1,0 +1,108 @@
+{
+  "country": "CA",
+  "language": "en",
+  "entries": [
+    {
+      "word": "PENS",
+      "meaning": "plural of pen",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Prince Edward Island (Île-du-Prince-Édouard)"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia (Nouvelle-Écosse)"
+        }
+      ]
+    },
+    {
+      "word": "PEON",
+      "meaning": "A lowly person; a peasant or serf; a labourer who is obliged to do menial work.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Prince Edward Island (Île-du-Prince-Édouard)"
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        }
+      ]
+    },
+    {
+      "word": "PENT",
+      "meaning": "Confinement; concealment.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Prince Edward Island (Île-du-Prince-Édouard)"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories (Territoires du Nord-Ouest)"
+        }
+      ]
+    },
+    {
+      "word": "NUMB",
+      "meaning": "Physically unable to feel, not having the power of sensation.",
+      "segments": [
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        }
+      ]
+    },
+    {
+      "word": "NUNS",
+      "meaning": "plural of nun",
+      "segments": [
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia (Nouvelle-Écosse)"
+        }
+      ]
+    },
+    {
+      "word": "NUPE",
+      "meaning": "Verified EN dictionary word (nupe) formed from CA subdivision codes.",
+      "segments": [
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island (Île-du-Prince-Édouard)"
+        }
+      ]
+    },
+    {
+      "word": "PEYTON",
+      "meaning": "Verified EN dictionary word (peyton) formed from CA subdivision codes.",
+      "segments": [
+        {
+          "code": "PE",
+          "name": "Prince Edward Island (Île-du-Prince-Édouard)"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon Territory (Teritoire du Yukon)"
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        }
+      ]
+    }
+  ]
+}

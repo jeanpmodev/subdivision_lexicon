@@ -1,0 +1,20 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require_relative "../lib/subdivision_lexicon"
+
+# Parses CLI arguments to export JSON or build the static GitHub Pages bundle.
+command = ARGV.shift
+
+case command
+when "lookup"
+  country = ARGV.shift || "BR"
+  puts SubdivisionLexicon.to_json(country: country, pretty: true)
+when "build"
+  out_dir = ARGV.shift || "dist"
+  tpl_dir = File.expand_path("../site", __dir__)
+  SubdivisionLexicon::SiteBuilder.build(output_dir: out_dir, template_dir: tpl_dir)
+  puts "Static site built in #{out_dir}"
+else
+  puts "Usage: subdivision_lexicon [lookup COUNTRY | build OUTPUT_DIR]"
+end

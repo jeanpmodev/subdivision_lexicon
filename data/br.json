@@ -1,0 +1,216 @@
+{
+  "country": "BR",
+  "language": "pt",
+  "entries": [
+    {
+      "word": "ACAL",
+      "meaning": "Verified PT dictionary word (acal) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AC",
+          "name": "Acre"
+        },
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        }
+      ]
+    },
+    {
+      "word": "ALGO",
+      "meaning": "Verified PT dictionary word (algo) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        },
+        {
+          "code": "GO",
+          "name": "Goiás"
+        }
+      ]
+    },
+    {
+      "word": "ALMA",
+      "meaning": "Verified PT dictionary word (alma) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        },
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        }
+      ]
+    },
+    {
+      "word": "ALPE",
+      "meaning": "Verified PT dictionary word (alpe) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        },
+        {
+          "code": "PE",
+          "name": "Pernambuco"
+        }
+      ]
+    },
+    {
+      "word": "ALTO",
+      "meaning": "Verified PT dictionary word (alto) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "APTO",
+      "meaning": "Verified PT dictionary word (apto) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AP",
+          "name": "Amapá"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "AMAL",
+      "meaning": "Verified PT dictionary word (amal) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AM",
+          "name": "Amazonas"
+        },
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        }
+      ]
+    },
+    {
+      "word": "AMPA",
+      "meaning": "Verified PT dictionary word (ampa) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "AM",
+          "name": "Amazonas"
+        },
+        {
+          "code": "PA",
+          "name": "Pará"
+        }
+      ]
+    },
+    {
+      "word": "BAAL",
+      "meaning": "Verified PT dictionary word (baal) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bahia"
+        },
+        {
+          "code": "AL",
+          "name": "Alagoas"
+        }
+      ]
+    },
+    {
+      "word": "BACE",
+      "meaning": "Verified PT dictionary word (bacê) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bahia"
+        },
+        {
+          "code": "CE",
+          "name": "Ceará"
+        }
+      ]
+    },
+    {
+      "word": "BAGO",
+      "meaning": "Verified PT dictionary word (bago) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bahia"
+        },
+        {
+          "code": "GO",
+          "name": "Goiás"
+        }
+      ]
+    },
+    {
+      "word": "BAMA",
+      "meaning": "Verified PT dictionary word (bamá) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bahia"
+        },
+        {
+          "code": "MA",
+          "name": "Maranhāo"
+        }
+      ]
+    },
+    {
+      "word": "BASE",
+      "meaning": "Verified PT dictionary word (base) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bahia"
+        },
+        {
+          "code": "SE",
+          "name": "Sergipe"
+        }
+      ]
+    },
+    {
+      "word": "BATO",
+      "meaning": "Verified PT dictionary word (bató) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "BA",
+          "name": "Bahia"
+        },
+        {
+          "code": "TO",
+          "name": "Tocantins"
+        }
+      ]
+    },
+    {
+      "word": "CEBA",
+      "meaning": "Verified PT dictionary word (ceba) formed from BR subdivision codes.",
+      "segments": [
+        {
+          "code": "CE",
+          "name": "Ceará"
+        },
+        {
+          "code": "BA",
+          "name": "Bahia"
+        }
+      ]
+    }
+  ]
+}

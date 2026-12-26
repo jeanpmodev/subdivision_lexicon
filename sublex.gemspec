@@ -1,5 +1,5 @@
 Gem::Specification.new do |spec|
-  spec.name          = "subdivision_lexicon"
+  spec.name          = "sublex"
   spec.version       = "0.1.1"
   spec.authors       = ["jeanpmodev"]
   spec.summary       = "Maps ISO 3166-2 subdivision codes into dictionary words."

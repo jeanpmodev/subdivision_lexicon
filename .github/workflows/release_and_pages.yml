@@ -49,4 +49,4 @@ jobs:
       - uses: rubygems/configure-rubygems-credentials@main
         with:
           owner: "259702"
-      - run: gem build subdivision_lexicon.gemspec && gem push subdivision_lexicon-*.gem
+      - run: gem build sublex.gemspec && gem push sublex-*.gem

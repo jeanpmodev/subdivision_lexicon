@@ -1,8 +1,12 @@
 # frozen_string_literal: true
 
 module SubdivisionLexicon
+  # Renders deterministic dark-themed SVG share cards for lexical entries.
   class SvgRenderer
     # Renders a deterministic SVG card displaying the word, segment blocks, and definition.
+    #
+    # @param entry [SubdivisionLexicon::Entry] the lexical entry to visualize
+    # @return [String] complete SVG XML document string
     def self.render(entry)
       blocks = build_blocks(entry.segments)
       <<~SVG
@@ -17,6 +21,9 @@ module SubdivisionLexicon
     end
 
     # Builds SVG badge elements for each subdivision code segment.
+    #
+    # @param segments [Array<Hash{Symbol => String}>] ordered subdivision segments
+    # @return [String] concatenated SVG `<rect>` and `<text>` elements
     def self.build_blocks(segments)
       segments.each_with_index.map do |seg, idx|
         x = 28 + (idx * 78)
@@ -28,6 +35,9 @@ module SubdivisionLexicon
     end
 
     # Escapes XML special characters to prevent malformed SVG output.
+    #
+    # @param text [Object] input value to sanitize for XML text nodes
+    # @return [String] XML-escaped string
     def self.escape(text)
       text.to_s.gsub("&", "&amp;").gsub("<", "&lt;").gsub(">", "&gt;").gsub('"', "&quot;")
     end

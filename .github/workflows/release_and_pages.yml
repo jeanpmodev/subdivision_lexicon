@@ -18,8 +18,23 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
-      - run: bundle exec rake test
-      - run: rbs -Isig validate --silent
+          bundler-cache: true
+      - name: Run test suite with SimpleCov
+        env:
+          COVERAGE: "true"
+        run: bundle exec rake test
+      - name: Upload coverage to Codecov
+        uses: codecov/codecov-action@v5
+        with:
+          files: ./coverage/coverage.json
+          token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: false
+      - name: Verify 100% YARD documentation coverage
+        run: |
+          bundle exec yard stats --list-undoc
+          bundle exec yard stats --list-undoc | grep -q "100.00% documented"
+      - name: Validate RBS signatures
+        run: rbs -Isig validate --silent
 
   pages:
     needs: quality
@@ -29,6 +44,7 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
+          bundler-cache: true
       - run: ruby bin/subdivision_lexicon build dist
       - uses: actions/upload-pages-artifact@v5
         with:
@@ -48,5 +64,3 @@ jobs:
           ruby-version: "3.3"
       - uses: rubygems/configure-rubygems-credentials@main
         with:
-          owner: "259702"
-      - run: gem build sublex.gemspec && gem push sublex-*.gem

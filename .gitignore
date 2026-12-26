@@ -1,2 +1,9 @@
 /dist
 *.gem
+
+coverage/
+.yardoc/
+doc/
+.bundle/
+vendor/
+Gemfile.lock

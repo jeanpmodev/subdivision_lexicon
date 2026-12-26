@@ -4,8 +4,13 @@ require "fileutils"
 require "json"
 
 module SubdivisionLexicon
+  # Builds the static website, JSON API endpoints, and SVG cards for GitHub Pages.
   class SiteBuilder
-    # Compiles static JSON datasets, SVG cards, and HTML assets into the target directory for GitHub Pages.
+    # Compiles static JSON datasets, SVG cards, and HTML assets into the target directory.
+    #
+    # @param output_dir [String] destination build directory (e.g., `"dist"`)
+    # @param template_dir [String] source directory containing HTML/CSS/JS site templates
+    # @return [String] JSON-encoded country entry count index written to `data/index.json`
     def self.build(output_dir:, template_dir:)
       FileUtils.mkdir_p(File.join(output_dir, "data"))
       FileUtils.mkdir_p(File.join(output_dir, "svg"))

@@ -46,7 +46,7 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
-      - uses: rubygems/configure-rubygems-credentials@v1
+      - uses: rubygems/configure-rubygems-credentials@main
         with:
           owner: "259702"
       - run: gem build subdivision_lexicon.gemspec && gem push subdivision_lexicon-*.gem

@@ -1,3 +1,25 @@
 Gem::Specification.new do |spec|
   spec.name          = "subdivision_lexicon"
-  spec.version       = "À¸Ä¸Äˆ(€ÍÁ•Œ¹…ÕÑ¡½ÉÌ€€€€€€€ôl‰©•…¹Áµ½‘•Ø‰t(€ÍÁ•Œ¹ÍÕµµ…Éä€€€€€€€ô€‰5…ÁÌ%M<€ÌÄØØ´ÈÍÕ‰‘¥Ù¥Í¥½¸½‘•Ì¥¹Ñ¼‘¥Ñ¥½¹…Éäİ½É‘Ì¸ˆ(€ÍÁ•Œ¹‘•ÍÉ¥ÁÑ¥½¸€€€ô€‰AÕÉ”µIÕ‰ä±¥‰É…Éä°1$Ñ½½°°…¹ÍÑ…Ñ¥Œİ½É±µ…À•¹•É…Ñ½ÈÑ¡…ĞÑÕÉ¹Ì%M<€ÌÄØØ´ÈÍÕ‰‘¥Ù¥Í¥½¸½‘•Ì¥¹Ñ¼‘¥Ñ¥½¹…Éäİ½É‘Ì°)M=8‘…Ñ…Í•ÑÌ°…¹MY…É‘Ì¸ˆ(€ÍÁ•Œ¹¡½µ•Á…”€€€€€€ô€‰¡ÑÑÁÌè¼½©•…¹Áµ½‘•Ø¹¥Ñ¡Õˆ¹¥¼½ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸¼ˆ(€ÍÁ•Œ¹±¥•¹Í”€€€€€€€ô€‰5%Pˆ(€ÍÁ•Œ¹É•ÅÕ¥É•‘}ÉÕ‰å}Ù•ÉÍ¥½¸€ô€ˆøô€Ì¸À¸Àˆ((€ÍÁ•Œ¹µ•Ñ…‘…Ñ„€ôì(€€€€‰¡½µ•Á…•}ÕÉ¤ˆ€ôø€‰¡ÑÑÁÌè¼½©•…¹Áµ½‘•Ø¹¥Ñ¡Õˆ¹¥¼½ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸¼ˆ°(€€€€‰Í½ÕÉ•}½‘•}ÕÉ¤ˆ€ôø€‰¡ÑÑÁÌè¼½¥Ñ¡Õˆ¹½´½©•…¹Áµ½‘•Ø½ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸ˆ°(€€€€‰‘½Õµ•¹Ñ…Ñ¥½¹}ÕÉ¤ˆ€ôø€‰¡ÑÑÁÌè¼½¥Ñ¡Õˆ¹½´½©•…¹Áµ½‘•Ø½ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸É•…‘µ”ˆ°(€€€€‰¡…¹•±½}ÕÉ¤ˆ€ôø€‰¡ÑÑÁÌè¼½¥Ñ¡Õˆ¹½´½©•…¹Áµ½‘•Ø½ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸½‰±½ˆ½µ…¥¸½!91=¹µˆ°(€€€€‰‰Õ}ÑÉ…­•É}ÕÉ¤ˆ€ôø€‰¡ÑÑÁÌè¼½¥Ñ¡Õˆ¹½´½©•…¹Áµ½‘•Ø½ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸½¥ÍÍÕ•Ìˆ°(€€€€‰™Õ¹‘¥¹}ÕÉ¤ˆ€ôø€‰¡ÑÑÁÌè¼½¥Ñ¡Õˆ¹½´½ÍÁ½¹Í½ÉÌ½©•…¹Áµ½‘•Øˆ°(€€€€‰ÉÕ‰å•µÍ}µ™…}É•ÅÕ¥É•ˆ€ôø€‰ÑÉÕ”ˆ(€ô((€ÍÁ•Œ¹™¥±•Ì€€€€€€€€€ô¥Él‰±¥ˆ¼¨¨¼¨ˆ°€‰Í¥œ¼¨¨¼¨ˆ°€‰‘…Ñ„¼¨¨¼¨ˆ°€‰‰¥¸¼¨ˆ°€‰1%9Mˆ°€‰I5¹µˆ°€‰!91=¹µˆ°€‰MUI%Qd¹µ‰t(€ÍÁ•Œ¹‰¥¹‘¥È€€€€€€€€ô€‰‰¥¸ˆ(€ÍÁ•Œ¹•á•ÕÑ…‰±•Ì€€€ôl‰ÍÕ‰‘¥Ù¥Í¥½¹}±•á¥½¸ˆ°€‰ÍÕ‰±•à‰t(€ÍÁ•Œ¹É•ÅÕ¥É•}Á…Ñ¡Ì€ôl‰±¥ˆ‰t)•¹(
+  spec.version       = "0.1.1"
+  spec.authors       = ["jeanpmodev"]
+  spec.summary       = "Maps ISO 3166-2 subdivision codes into dictionary words."
+  spec.description   = "Pure-Ruby library, CLI tool, and static world map generator that turns ISO 3166-2 subdivision codes into dictionary words, JSON datasets, and SVG cards."
+  spec.homepage      = "https://github.io"
+  spec.license       = "MIT"
+  spec.required_ruby_version = ">= 3.0.0"
+
+  spec.metadata = {
+    "homepage_uri" => "https://github.io",
+    "source_code_uri" => "https://github.com",
+    "documentation_uri" => "https://github.com",
+    "changelog_uri" => "https://github.com",
+    "bug_tracker_uri" => "https://github.com",
+    "funding_uri" => "https://github.com",
+    "rubygems_mfa_required" => "true"
+  }
+
+  spec.files         = Dir["lib/**/*", "sig/**/*", "data/**/*", "bin/*", "LICENSE", "README.md", "CHANGELOG.md", "SECURITY.md"]
+  spec.bindir        = "bin"
+  spec.executables   = ["subdivision_lexicon", "sublex"]
+  spec.require_paths = ["lib"]
+end

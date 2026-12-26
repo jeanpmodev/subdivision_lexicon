@@ -53,6 +53,8 @@ jobs:
 
   publish-gem:
     needs: quality
+  publish-gem:
+    needs: quality
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     permissions:
@@ -64,3 +66,5 @@ jobs:
           ruby-version: "3.3"
       - uses: rubygems/configure-rubygems-credentials@main
         with:
+          owner: "259702"
+      - run: gem build sublex.gemspec && gem push sublex-*.gem

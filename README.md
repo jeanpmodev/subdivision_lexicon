@@ -6,7 +6,7 @@
 [![Ruby](https://img.shields.io/badge/Ruby-%3E%3D%203.0.0-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![RBS Typed](https://img.shields.io/badge/RBS-Typed-007ec6?logo=ruby&logoColor=white)](https://github.com/jeanpmodev/subdivision_lexicon/tree/main/sig)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/jeanpmodev/subdivision_lexicon/blob/main/LICENSE)
-[![RbPkgScore Pilot](https://img.shields.io/badge/RbPkgScore-1000%2F1000%20Pilot-00e5ff?logo=shield&logoColor=white)](https://pypkgscore.com)
+[![RbPkgScore Pilot](https://img.shields.io/badge/RbPkgScore-1000%2F1000%20Pilot-00e5ff?logo=shield&logoColor=white)](https://github.io)
 
 Pure-Ruby library, CLI (`sublex`), and interactive world map turning ISO 3166-2 subdivision codes into dictionary words, JSON datasets, and SVG cards.
 

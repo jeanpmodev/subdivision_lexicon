@@ -14,7 +14,6 @@ Gem::Specification.new do |spec|
     "documentation_uri" => "https://github.com",
     "changelog_uri" => "https://github.com",
     "bug_tracker_uri" => "https://github.com",
-    "funding_uri" => "https://github.com",
     "rubygems_mfa_required" => "true"
   }
 

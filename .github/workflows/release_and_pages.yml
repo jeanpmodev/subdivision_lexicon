@@ -24,7 +24,7 @@ jobs:
           COVERAGE: "true"
         run: bundle exec rake test
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v7
         with:
           files: ./coverage/coverage.json
           token: ${{ secrets.CODECOV_TOKEN }}
